@@ -32,6 +32,37 @@ Use the Viral Shorts orchestra, agent demo style, on my video. Analyse the video
 
 That is it. Setup once, then every video after that is steps 3 to 6.
 
+## Just ask for things like this
+
+You do not need to know any style names. If you can dream it, type it in plain words and the hub works out which skills and motions to use. Zoom-ins, flashing cuts, words that pop, diagrams that draw themselves: that is the hub's problem, not yours. Start with sentences like these:
+
+1. **Turn my long tutorial into viral clips.**
+   Type: `Turn my long tutorial into viral clips. Analyse it first and show me the best moments before you cut.`
+2. **Make my video look exciting.** Zoom-ins on the good lines, fast cuts, things moving when I talk.
+   Type: `Make my video more exciting. Add zoom-ins, punch cuts, and motion where it helps, and show me the plan first.`
+3. **Add teaching motion to my tutorial.** Diagrams that build as I explain, numbers that pop when I say them.
+   Type: `Add educational motion pieces to my tutorial: diagrams that build as I talk, and my key numbers shown big.`
+4. **Tidy up me talking.** Cut my mistakes, my ums, and the dead air.
+   Type: `Clean up my talking video. Show me the mistakes you found before you cut any of them.`
+5. **Turn my news video into shorts.** One story per clip, with the source on screen.
+   Type: `Turn my AI news video into one short per story, with the source shown on screen.`
+6. **Make it look like a game, an old camera, or a chalkboard.**
+   Type: `Make my video look like a GTA loading screen.` (Or: `an old 2003 camcorder`, or `a chalkboard lesson`.)
+7. **Show the wrong way and the right way together.**
+   Type: `Show the wrong way and the right way side by side for this topic: [YOUR TOPIC].`
+8. **Cut it to the music.** Every cut on the beat.
+   Type: `Cut my video to the beat of this song: [SONG OR FILE]. Show me the beat map first.`
+9. **Put big popping captions on it.** The important word lights up.
+   Type: `Add popping captions to my video, with the key word highlighted in colour.`
+10. **Zoom into my screen where it matters,** so people on phones can actually see what I clicked.
+    Type: `Zoom into the important parts of my screen and label them, so it is easy to follow on a phone.`
+11. **Make my podcast a video.** A moving waveform, captions, something to look at.
+    Type: `Turn my podcast audio into a video with a moving waveform and captions.`
+12. **Copy a clip you love.** Drop in the clip and type:
+    `Use this clip as my exemplar. Work out how it is made, pace, captions, motion, and make my video feel like it. Do not copy its words.`
+
+If your idea is not on this list, type it anyway in your own words. The conductor's whole job is turning "make it pop" into the right combination of skills.
+
 ## The Top 10 orchestras
 
 The ten styles worth trying first. Each one says what it makes and the exact words to type.
