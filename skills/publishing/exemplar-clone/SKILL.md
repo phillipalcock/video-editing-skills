@@ -77,3 +77,10 @@ Mechanics are not what make a sample good. Before planning, the style sheet must
 ## Phase 3 ends with clone-qa
 
 After the last Short is rendered, run the clone-qa skill: side-by-side contact sheets, the 10-point rubric, the two weakest points fixed and re-rendered. The scores go in the delivery. Skipping clone-qa on a clone job is not an option the plan can choose.
+
+## Evidence standards (run 2)
+
+- **Chance baseline for linkage claims.** "A whoosh on every cut" needs numbers: count cuts with an audio onset within 150ms and compare against the chance rate for that onset density (`tools/measure_cuts.py` prints both). Run 2 found 12 of 22, against a 54 percent chance baseline: not demonstrable, correctly labelled interpretation. Any claim of the form "X is attached to Y" carries its baseline or is labelled a guess.
+- **In-shot zoom is measurable.** Feature tracking (ORB plus RANSAC, `tools/measure_zoom.py`) gives cumulative scale per shot. The benchmark's energy turned out to come from hard cuts, not animated zooms, and the style sheet should say which.
+- **On-screen text about music is not evidence of the video's own music.** A visible line like "lo-fi beat at 120 BPM" describes the video's topic. The soundtrack's tempo is measured spectrally or labelled inferred.
+- **Geometry is measured on this file.** Panel sizes, crop rectangles, and upscale factors come from frames of the actual footage, with the frame named. Numbers carried over from another job's log were wrong twice in run 2.

@@ -7,6 +7,10 @@ description: The final visual check on every hub video: a contact sheet of frame
 
 An agent cannot watch a video the way a person does. It can read a grid of frames, and a grid does not lie. Every hub delivery ends here. (This is the lesson of Cole Medin's edit-video pipeline: every stage ends in a check the agent can actually read.)
 
+## Before any full render: the layout test sheet
+
+Run `tools/layout_test.py plan.json` and read the sheet: one still per layout at the start, middle, and end of its push. Run 2 needed eight full renders because layout problems (clipped titles, caption collisions, crop-edge fragments) were found one at a time. The test sheet finds them in one image. No full render happens before the sheet is read.
+
 ## Workflow
 
 1. From the **finished render** (never the timeline), extract a contact sheet: one frame every second, plus the exact frames of the hook (0, 1, 2, 3 seconds), every graphic event, and the end card.
@@ -24,3 +28,7 @@ An agent cannot watch a video the way a person does. It can read a grid of frame
 ## Rules
 
 - The grid comes from the exported file the user will upload, at the export preset they will use. A check on any other file checks nothing.
+
+## Known limits, named
+
+"Faces whole" is judged against the source: if the recording itself clips the hat or the chin, the delivery notes name it as a source limit rather than a layout failure, and the recording guide is the fix for next time.

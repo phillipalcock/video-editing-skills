@@ -32,3 +32,7 @@ ffmpeg -i master.mp4 -c:v libx264 -b:v 19M -maxrate 24M -bufsize 48M -pix_fmt yu
 
 - `-ac 2` is not optional: a mono source upmixed at export changes the peak reading (forcing stereo lowers each channel by about 3 dB). Loudness and true peak are always measured **on the exported stereo file**, and the delivery notes say so.
 - The sample's frame rate in a cloned style is information for the style sheet only. This table decides the export rate: match the source.
+
+## Two-step export is allowed
+
+Rendering video first and muxing audio after (video stream copied, no re-encode) is a legitimate route, because the audio is usually mixed separately with `tools/mix.py`. The rule that matters is unchanged: every platform file derives from the master, never from another platform file. Note on the table's audio row: AAC at `-b:a 320k` typically lands near 266 kbps in practice; read the row as "up to 320k".

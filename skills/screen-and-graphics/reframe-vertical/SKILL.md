@@ -36,3 +36,11 @@ The plan states when the fallback is in use and why, before building, so the lay
 ## No dead space
 
 Whatever the layout, the frame is full. If a fallback card leaves more than about 15 percent of the frame as empty blur or black, the layout is wrong: enlarge the face card to fill its zone, enlarge the proof region, or switch to the face-forward split (face large below, proof strip above). Dead space reads as unfinished, and it is the first thing a viewer feels without knowing why.
+
+## The user-approved upscale
+
+The 150 percent limit is the default, not a wall. A true full-screen face from a 1080p source is about 1.78x, and sometimes that is the right call. The path: the plan raises the factor per layout at plan time, the user approves or declines, and the approved factor is recorded in `delivery.md`. What is banned is exceeding the limit silently. Note the opposite case too: a face panel that is already 9:16 (for example 608x1080) needs no fallback at all, just scale to fill.
+
+## Crop edges
+
+A crop rectangle must not slice through a text line, a title underline, or a UI edge. Fragments at crop edges ("ns" of a title, a yellow sliver of an underline) were the top cause of re-renders in run 2. Check every crop by reading its edge pixels on the layout test sheet before rendering.

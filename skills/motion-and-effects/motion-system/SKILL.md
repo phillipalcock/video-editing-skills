@@ -47,3 +47,5 @@ description: The hub's motion physics: named easing curves with numbers, keyfram
 - **Entrances in a Short start almost settled**: entrance animations begin at about 85 percent of their final state, never from empty. Frame 0 must already show the layout, because frame-grid QA requires the claim or the layout visible in frame one or two. A build-up from nothing is a long-form device; in a Short it reads as a broken first frame.
 - **Badges and overlays end on the next cut**, exactly, never on a fixed offset like "plus 0.2s". A badge that outlives its stitch by five frames sits on top of the next sentence's captions.
 - **Performance**: blur and shadow effects render at quarter resolution and scale up, and static shadows are cached. A full-res blur on a 1080x1920 canvas has cost a real run 0.67s per frame before anyone noticed.
+
+- **Pushes on legible text are capped at 2 percent** (1.00 to 1.02). A 10 percent push on a slide or list crops its own first and last lines as it grows. Bigger pushes belong on faces and pictures, never on text the viewer is reading.

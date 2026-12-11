@@ -25,3 +25,7 @@ Measured, not guessed. Every hub delivery is measured with a loudness tool (FFmp
 
 - A delivery with no loudness numbers is unfinished, the same as a delivery with no caption check.
 - Do not fix quiet source audio by slamming a limiter. Raise, then compress gently, and note the fix: crushed voice is worse than quiet voice.
+
+## The working chain
+
+`tools/mix.py` implements the chain that produced -14.2 LUFS and -1.8 dBTP on run 2: music sidechain-ducked under the voice (threshold 0.02, ratio 8, attack 150ms, release 300ms), SFX placed at their events, then two-pass loudnorm (measure, then apply with measured values, linear mode) to -14 LUFS, and a limiter at 0.84 as the ceiling. Use the script rather than rebuilding the chain from memory.
