@@ -22,3 +22,11 @@ Whisper is a good listener and a confident liar. This pass is where its lies get
 ## Rules
 
 - Never silently "improve" wording. Fixing recognition is the job; editing what the person said is not. Fillers and grammar stay exactly as spoken at this stage. Cutting them is a later, approved decision.
+
+## The "needs the speaker" list
+
+Some words no model can settle: "going to" or "gonna" at low confidence, a phrase two models hear differently, a sentence that makes no sense as transcribed. Do not guess these, and do not bury them.
+
+- Collect them during the fix pass into a short list: timestamp, what the transcript says, the alternative it might be, confidence if known.
+- The list goes to the user **at plan time**, before any render. One blocked Short waiting on a ten-second answer is cheaper than a re-render.
+- Until the speaker answers, captions use the higher-confidence reading and the plan marks the clip as carrying an open question.

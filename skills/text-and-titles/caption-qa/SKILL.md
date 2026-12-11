@@ -9,7 +9,7 @@ Captions are checked, not admired. This pass runs on every captioned delivery.
 
 ## The checks
 
-1. **Drift.** Sample at least ten caption chunks across the video (start, middle, end, fastest speech, quietest speech). For each, compare the caption's on-screen moment to the spoken word in the audio. Drift over 200ms fails that chunk and triggers a full re-check of its section.
+1. **Drift (acoustic first).** The primary timing check is mechanical: compare each sampled caption's onset with the speech-run onset in the voice track (an agent cannot listen, so onsets are the evidence). Sample at least ten chunks across the video (start, middle, end, fastest speech, quietest speech). Drift over 200ms fails that chunk and triggers a full re-check of its section. A second transcription (a different model) may be run as a **wording** sanity check only: a second ASR is not a timing referee, its own timestamps place pauses inside words and disagree with the voice track too often to judge drift.
 2. **Readability.** Every chunk passes the readability spec in caption-presets: max 42 characters per line, max 20 characters per second on screen, minimum 0.8 seconds per chunk. A chunk that cannot be read in its own duration is re-chunked, never sped up.
 3. **Wording.** Caption text equals the fixed transcript, word for word, including names from the glossary. Any caption that "tidies" speech fails.
 4. **Placement.** No caption covers a mouth, a name tag, the thing being demonstrated, or a platform UI zone. Check on the busiest frame.

@@ -18,7 +18,7 @@ This repository holds skills (single jobs) and styles (orchestras: tested combin
    - A concept that needs diagrams and motion graphics: **explainer**
    - A product, course, or offer launch: **launch**
    If two styles fit, name both in one line each and ask the user to pick. If the user already named a style, use it.
-3. **Install the skills the style needs.** Copy each required skill folder from this repository into the working project's skills folder (`.claude/skills/` in a Claude Code project), keeping the folder name. Skills already installed are not copied again. Tell the user which skills you installed, in one short list. A skill that needs an account the user does not have (for example a Tella skill when the video is not in Tella) is replaced by the closest local skill in the same category, and the swap is stated.
+3. **Install the skills the style needs.** Either copy each required skill folder into the working project's skills folder (`.claude/skills/` in a Claude Code project), keeping the folder name, or, when the hub is cloned inside the project, read the skills directly from the hub folder. Both count as installed. Tell the user which skills you installed or read, in one short list. Skills already present are not copied again. A skill that needs an account the user does not have (for example a Tella skill when the video is not in Tella) is replaced by the closest local skill in the same category, and the swap is stated.
 4. **Hand over to the style.** Follow the style's own SKILL.md in `styles/` from its first step. Every style shows its plan and gets the user's approval before anything renders.
 5. **Log the result.** Note the style used, the skills installed, and the user's verdict in the project notes, so a combination the user liked is the default next time and one they rejected is not proposed again without saying so.
 
@@ -38,4 +38,4 @@ Every job, whatever the style, runs inside the production layer:
 
 - Never promise a style can do something its skills cannot do. If no style fits, say so and offer the closest one, labelled as closest.
 - One style drives each video. Two styles are never mixed on the same video unless the user asks for variants, in which case each variant is a separate finished piece.
-- Installation is copying folders from this repository only. Nothing is downloaded from anywhere else during a job.
+- **One download rule**: skills are installed only from this repository, never from anywhere else. Assets (sound effects, music, images) may be sourced online only when the user grants permission for that job, and every asset is logged with its source and licence. Tool and model downloads (for example a Whisper model or a Python package) are setup, not job content: they are allowed, and they are reported.

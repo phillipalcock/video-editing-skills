@@ -34,3 +34,15 @@ All presets share one foundation: a transcript with word-level timestamps. No pr
 - **Max 20 characters per second** on screen. Fast speech gets more chunks, never faster captions.
 - **Minimum 0.8 seconds** per chunk. A chunk that cannot be read in its time is re-chunked.
 - Reading speed is a delivery requirement, checked by caption-qa before anything ships.
+
+## Pace modes (which limits win)
+
+Two modes exist, and the plan chooses one before any caption is timed:
+
+- **Hub-strict** (the default for teaching and explainers): the limits above, no exceptions.
+- **Exemplar pace** (when cloning a viral style whose captions run faster, typically around 0.5s per chunk): the sample's measured pace wins. Chunks may go to 0.45s and up to about 26 characters per second. Every chunk that breaks the hub-strict limits is counted, and the count plus the mode are written in `delivery.md`. Silent deviation is the failure, not the deviation itself.
+
+## Two-line chunks
+
+- A two-line chunk uses about 85 percent of the single-line type size, so the block does not grow over the picture.
+- Place the block clear of known graphic bands in the footage (footers, banners, hats, name tags). Where the layout has a fixed band, the plan names the caption position for that layout instead of discovering the clash at QA.

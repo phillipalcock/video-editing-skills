@@ -28,10 +28,10 @@ Made by Phillip Alcock (PCA Media), a teacher who makes videos about AI.
 **2. Paste this, word for word:**
 
 ```
-Set up the Video Editing Skills hub. Clone https://github.com/phillipalcock/video-editing-skills into this folder, read the README and manifest.json, and tell me when you are ready. Do not edit anything yet.
+Set up the Video Editing Skills hub. Clone https://github.com/phillipalcock/video-editing-skills into a subfolder called hub inside this folder (my videos are already here; do not move, rename, or overwrite anything). Read hub/README.md and hub/manifest.json, run hub/tools/doctor.py and tell me what it reports, then tell me when you are ready. Do not edit anything yet.
 ```
 
-**3. Wait** until Claude says it is ready.
+**3. Wait** until Claude says it is ready. It will also tell you what the doctor check found: your machine's transcription speed route, so there are no surprises mid-job.
 
 That is the whole setup, and you only do it once. From now on, every video is just: drop the video in, type what you want, approve the plan, get your clips.
 
@@ -128,6 +128,7 @@ Your idea not on the list? Type it anyway. Turning "make it pop" into the right 
 - **The style is not what you meant.** Name the effect or drop in a sample video. Plain descriptions drift; examples do not.
 - **A name or word is wrong in the captions.** Say which word. The transcript gets fixed in the project's glossary, and that fix applies to every clip after it.
 - **The clip feels slow.** Type: `Tighten it: cut the silences and fillers, keep my meaning exactly.` The hub's cut rules do the rest.
+- **A render is taking forever, or you want to see it before committing.** Type: `Render only the first 5 seconds and show me the frame grid.` A cheap test render catches layout, caption, and hook problems before a full render spends your time.
 
 ## Why the clips come out accurate
 
@@ -139,6 +140,8 @@ Under the styles sits a production layer that runs on every job: transcription w
 - `styles/` - one folder per style, each a complete orchestrated workflow, plus the Top 10 effects in `styles/top10/`.
 - `skills/` - the individual skills, organised by job: `clipping`, `cutting`, `text-and-titles`, `screen-and-graphics`, `motion-and-effects`, `publishing`.
 - `manifest.json` - the machine-readable catalogue: every style, the skills it needs, and where they live. Agents read this, not the README.
+- `tools/` - small scripts that ship with the hub: `doctor.py` checks your machine at setup, and `plan-template.json` is the plan format builds are written from.
+- `lessons.md` - what real runs taught the hub, appended after every job.
 - `SOURCES.md` - where every skill came from and its licence.
 
 ## What you need
