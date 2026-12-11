@@ -26,6 +26,14 @@ This repository holds skills (single jobs) and styles (orchestras: tested combin
 
 The hub's front door is the Top 10: ten named orchestrations in `styles/top10/`, each built for 20 to 30 seconds of raw footage. If the user names one (The Showcase Effect, The GTA Drop, The Trailer Cut, Time Machine '03, The Showdown, Drop the Beat, The Infinite Dive, The Living Diagram, Headline Pop, Chalk It Up), do not route to a general style: read that orchestration's own SKILL.md, install exactly the skills it lists, and follow its workflow. The `top10` section of `manifest.json` maps each name to its file and its skills.
 
+## The production layer (not optional)
+
+Every job, whatever the style, runs inside the production layer:
+
+- **First**: `project-skeleton` sets up the folders, then `word-align` transcribes with word-level timestamps, then `transcript-fix` corrects it. No cutting or captioning happens from a raw transcript.
+- **Standards while working**: `cut-rules` governs every cut, `motion-system` governs every animation, `style-pack` governs every piece of text, `title-templates` governs every card, `sfx-kit` and `grade-presets` govern sound and colour.
+- **Last**: `caption-qa`, `loudness-standard` (measured on the exported file), and `frame-grid-qa`. A delivery that skipped a closing check is labelled with the check it skipped.
+
 ## Rules
 
 - Never promise a style can do something its skills cannot do. If no style fits, say so and offer the closest one, labelled as closest.

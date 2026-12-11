@@ -332,6 +332,10 @@ DELIVER: the video, the exact text of the end card, and one suggested post capti
 
 Beyond the six orchestras, the hub carries a **catalogue of 30+ styles** in `styles/STYLES.md`: GTA loading screen and GTA cinematic, old school camcorder, 90s VHS, Y2K digicam, claymation, karaoke pop, glitch, infinite zoom, beat sync, wrong/right split (the teacher favourite), chalkboard classroom, and more. Name any of them and the conductor installs what that style needs.
 
+## Built to be accurate, not just pretty
+
+Under the styles sits a production layer that runs on every job: transcription with word-level timestamps and a correction pass (so cuts and captions land on the real words), cutting rules with real numbers, caption readability limits, motion curves with actual easing values, a sound kit and a loudness standard, export presets per platform, and a frame-by-frame final check on the exported file. You never see most of it. You just get clips that are right.
+
 ## How it is organised
 
 - `orchestrator/` - the conductor. It routes your request to a style and installs what the style needs.

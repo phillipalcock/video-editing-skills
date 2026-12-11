@@ -219,7 +219,22 @@
   "terrain-sound-visualizer": "skills/publishing/terrain-sound-visualizer",
   "trend-watcher": "skills/publishing/trend-watcher",
   "versus-card": "skills/publishing/versus-card",
-  "exemplar-clone": "skills/publishing/exemplar-clone"
+  "exemplar-clone": "skills/publishing/exemplar-clone",
+  "word-align": "skills/cutting/word-align",
+  "transcript-fix": "skills/cutting/transcript-fix",
+  "speaker-labels": "skills/cutting/speaker-labels",
+  "cut-rules": "skills/clipping/cut-rules",
+  "reframe-vertical": "skills/screen-and-graphics/reframe-vertical",
+  "caption-qa": "skills/text-and-titles/caption-qa",
+  "style-pack": "skills/text-and-titles/style-pack",
+  "title-templates": "skills/text-and-titles/title-templates",
+  "motion-system": "skills/motion-and-effects/motion-system",
+  "grade-presets": "skills/motion-and-effects/grade-presets",
+  "sfx-kit": "skills/publishing/sfx-kit",
+  "loudness-standard": "skills/publishing/loudness-standard",
+  "export-presets": "skills/publishing/export-presets",
+  "frame-grid-qa": "skills/publishing/frame-grid-qa",
+  "project-skeleton": "skills/publishing/project-skeleton"
  },
  "top10": {
   "proof-pop": {
@@ -333,5 +348,23 @@
     "exemplar-clone": "skills/publishing/exemplar-clone"
    }
   }
+ },
+ "production_layer": {
+  "always_first": [
+   "project-skeleton",
+   "word-align",
+   "transcript-fix"
+  ],
+  "always_last": [
+   "caption-qa",
+   "loudness-standard",
+   "frame-grid-qa"
+  ],
+  "standards": [
+   "cut-rules",
+   "motion-system",
+   "style-pack",
+   "export-presets"
+  ]
  }
 }

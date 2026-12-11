@@ -60,6 +60,10 @@
 42. **Format Factory** (style: format-factory) - tier lists, levels, rankings, paid vs free, before/after/diagram, out of 10.
 43. **Loop and Sound** (style: loop-and-sound-style) - seamless loops, reactive audiograms, trending sound templates.
 
+## The production layer
+
+Under every style sits the production layer, the numbers that make output accurate instead of approximate: word-align and transcript-fix (transcription law), cut-rules, speaker-labels, reframe-vertical, caption-qa, style-pack, title-templates, motion-system (easing values and keyframe templates), grade-presets, sfx-kit, loudness-standard, export-presets, frame-grid-qa, and project-skeleton. The conductor installs them with every job. They are listed in the manifest under `production_layer`.
+
 ## Sources for this catalogue
 
 Trending looks checked December 2026: the GTA VI poster and cinematic filters, Y2K digicam, 90s VHS, PS2 retro 3D, Frutiger Aero, claymation, anime cel and disposable film playbook at SwiftXEO (swiftxeo.com/docs/prompting/filters-and-aesthetics); the early-2000s camcorder vlog technique breakdown at top5apps.ai; GTA trailer shot grammar at dunduntoken.com; the 71 viral formats research at gimmethesauce.com (wrong/right at 78.3M views on its example); beat sync, speed ramping and transition trends at aaryaedits.com.
