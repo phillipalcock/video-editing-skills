@@ -25,6 +25,7 @@ THE BUILD
 1. Analyse the clip: list every claim, and the exact frame that proves each one. A claim with no proving frame is flagged, never faked.
 2. Plan the zooms: one zoom per claim, landing on the key word.
 3. Build: split, join captions, zooms, a subtle push-in on you when the energy rises.
+4. When the source is low resolution, use the face-forward fallback: you fill the lower two thirds at the largest honest size, the proof runs as a strip across the top, and no empty third is left as blur. Work the proof as a sequence, not a backdrop: zoom to each region of the slide, screen, or document as it is named, so one static visual becomes four or five proof moments.
 4. Check: sound off, the showcase alone tells the story. Sound on, every zoom lands on its word.
 
 ## With a viral video sample

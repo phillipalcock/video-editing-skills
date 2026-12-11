@@ -32,3 +32,7 @@ The 150 percent upscale limit does not bend for small sources. When the subject 
 - Captions go under the card, in the blurred zone, where nothing competes with them.
 
 The plan states when the fallback is in use and why, before building, so the layout the user approves is the layout that ships.
+
+## No dead space
+
+Whatever the layout, the frame is full. If a fallback card leaves more than about 15 percent of the frame as empty blur or black, the layout is wrong: enlarge the face card to fill its zone, enlarge the proof region, or switch to the face-forward split (face large below, proof strip above). Dead space reads as unfinished, and it is the first thing a viewer feels without knowing why.

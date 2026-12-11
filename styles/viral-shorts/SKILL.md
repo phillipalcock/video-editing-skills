@@ -93,6 +93,7 @@ STYLE RULES (agent demo)
 - Proof chain, not promises: show the prompt, then the code or settings, then progress (a filling grid, a counter, a log), then the finished result playing.
 - State real numbers and show them on screen: frames, minutes, seconds, resolution. Never round a number into hype.
 - A new visual every 1 to 2 seconds. No shot outstays its point.
+- Layout rhythm: alternate the split with full-screen proof cards and full-screen face punch-ins on the emphasis lines. Never hold one layout longer than about 3 seconds. The presenter goes full screen for the claim and the payoff; the proof goes full screen when it is being examined.
 
 CHECKS BEFORE YOU DELIVER
 - Hook lands in the first 3 seconds of every clip.
