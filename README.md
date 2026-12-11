@@ -1,30 +1,38 @@
 # Video Editing Skills
 
-A hub of video editing skills and style orchestras, by Phillip Alcock (PCA Media).
+**Turn one long video into shorts people actually watch, by telling Claude a style name.**
 
-Skills are single jobs: cut the mistakes, animate the titles, spotlight the screen. **Styles are orchestras**: tested combinations of skills that produce one recognisable kind of video. You do not pick skills. You pick a style, and the orchestra installs the skills it needs and runs them in order.
+This is a free library of video editing skills and ready-made styles for AI agents like Claude Code. You do not need to know how to edit. You do not need to learn any software in this library. You talk, Claude edits.
 
-## Use it in 30 seconds
+Made by Phillip Alcock (PCA Media), a teacher who makes videos about AI.
 
-1. Connect this repository to your AI agent (in Claude Code, add the repo to your project, or clone it).
-2. Give the agent a video and name a style:
+## Start here: your first clip in about 5 minutes
 
-> "Use the **viral shorts** orchestra, agent demo style, on this recording of my AI news show."
+You need three things: a computer, Claude Code (the Claude app for your computer works the same way for this), and one video you recorded. A tutorial, a talk, you explaining the news, anything long.
 
-3. The conductor reads the catalogue, installs the skills that style needs into your project, shows you the plan, and edits once you approve.
+**Step 1. Open Claude** in an empty folder on your computer. Any folder. Make a new one called `my-videos` if you are not sure.
 
-## The styles
+**Step 2. Paste this exact message into Claude:**
 
-| Style | Give it | Get back |
-| --- | --- | --- |
-| **viral-shorts** | One long video: a tutorial, a talk, an AI news recording | A pack of vertical shorts in your chosen variant: popping text, agent demo, agent style, influencer, or clean educator |
-| **tutorial-series** | Your step by step tutorial recording | A numbered series of shorts, one complete step each, with the prompts you typed as copy-ready text |
-| **ai-news-shorts** | A long AI news or commentary recording | One short per story, source shown on screen, key number as a callout |
-| **talking-head-polish** | A raw talking head recording in Tella | The same video tightened: mistakes out, filler trimmed, punch-ins and layouts where they help |
-| **explainer** | A script or a recorded explanation | An explainer where diagrams and numbers animate in time with the voice |
-| **launch** | A launch recording plus the offer details | A launch video built around one action, with a matching end card |
+```
+Set up the Video Editing Skills hub for me. Clone https://github.com/phillipalcock/video-editing-skills into this folder, then read its README.md and manifest.json so you know every style and skill in it. When you are ready, ask me which video I want to edit and which style I want to use. Do not edit anything yet.
+```
 
-The quality bar for shorts is written into the viral-shorts orchestra: a claim in the first 2 seconds with the proof already on screen, evidence shown for every claim, real numbers, a new visual every 1 to 2 seconds.
+Claude will download the library and get ready. This is the only setup you ever do. When you come back tomorrow, the library is still there.
+
+**Step 3. Give Claude your video, and pick a style.** Drag your video file into the chat (or tell Claude where it is), then paste one of the quick start prompts below. The most popular one is Viral Shorts, so start there if you are unsure.
+
+**Step 4. Approve the plan.** Claude will always show you a plan first: the clips it found, the style it will apply, the skills it installed. Read it, say yes or ask for changes. Nothing is rendered before you approve. That is a rule of this library, not a favour.
+
+**Step 5. Get your clips.** Claude delivers the finished clips with titles and descriptions, ready to post.
+
+That is the whole system: open Claude, paste one setup message, give it a video, pick a style, approve, post.
+
+## The two habits that make the clips good
+
+**Always ask Claude to analyse your video first.** Never say "make me shorts" with nothing else. Say "analyse this video first: transcribe it, tell me the strongest moments and why, then propose clips." The prompts below all build this in. An agent that has studied your video makes clips about your best moments. An agent that has not guesses, and guessing looks generic.
+
+**Give it an exemplar when you can.** An exemplar is a clip you love, the kind of thing you want yours to feel like. Drop it in and say: "Use this clip as my exemplar. Match its pace, its captions, and how it shows proof on screen. Do not copy its words or its content." One exemplar teaches Claude more about your taste than ten paragraphs of description. This library was built with an exemplar: a short where a creator shows an AI building a 3D animation, with the result on screen in the first 2 seconds, the code and the render shown as proof, and real numbers throughout. That is the quality bar written into the Viral Shorts style.
 
 ## Copy-ready prompts
 
