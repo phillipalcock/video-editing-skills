@@ -1,11 +1,11 @@
 ---
 name: the-showdown-orchestra
-description: The Showdown: a complete orchestration for 20 to 30 seconds of raw footage. Parent style: wrong-right-split variant. Triggers on "the showdown", or a request matching its input.
+description: The Showdown: a Top 10 orchestration in the Video Editing Skills hub, built for 20 to 30 seconds of raw footage. Triggers on "analyse this video and create a Showdown effect", "The Showdown", or a request matching what it makes.
 ---
 
 # The Showdown
 
-An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of raw footage: small input, finished short. Like every hub orchestration, it analyses first, shows a plan, and edits only after the user approves.
+A Top 10 orchestration in the Video Editing Skills hub. Small input, finished short: 20 to 30 seconds of raw footage in, one effect out. The user asks in plain words: **"Analyse this video and create a Showdown effect."** The agent does the rest: analyse first, show a plan, edit only after the user says yes.
 
 ## Skills this orchestration installs
 
@@ -14,14 +14,15 @@ An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of
 - `skills/text-and-titles/caption-presets` (caption-presets)
 - `skills/cutting/tella-auto-layouts` (tella-auto-layouts)
 
-Input: 20 to 30 seconds showing a task done two ways, or two takes: the wrong way and the right way. Output: both in one frame, cross vs tick.
-## Workflow
-1. Pair the beats: every beat is one wrong attempt and its right version, visible together.
-2. Hook: both sides on screen in the first 2 seconds, red cross and green tick showing.
-3. One word at a time in the centre names the difference. Nothing more is written.
-4. End on the right side full frame for 1 second. The fix is the last thing seen.
-5. Check: sound off, the clip still teaches.
+WHAT IT LOOKS LIKE
+Two versions of the same moment, fighting in one frame. Wrong way on the left under a red cross, right way on the right under a green tick. One white word at a time in the middle names the difference. At the end the right side takes the whole frame. Lesson landed, sound off, any language.
+
+THE BUILD
+1. Analyse the clip: pair every beat, wrong attempt and its right version. A beat with no visible wrong version does not belong here.
+2. Hook: both sides up in the first 2 seconds, marks showing.
+3. Build the split, the centre words, the full-frame finish.
+4. Check: mute it. If it still teaches, it works.
 
 ## The prompt
 
-Type: `Use the The Showdown orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+Type: `Analyse this video and create a Showdown effect. Show me your plan before you edit, and only edit after I say yes.`

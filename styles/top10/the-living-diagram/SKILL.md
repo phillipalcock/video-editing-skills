@@ -1,11 +1,11 @@
 ---
 name: the-living-diagram-orchestra
-description: The Living Diagram: a complete orchestration for 20 to 30 seconds of raw footage. Parent style: explainer variant. Triggers on "the living diagram", or a request matching its input.
+description: The Living Diagram: a Top 10 orchestration in the Video Editing Skills hub, built for 20 to 30 seconds of raw footage. Triggers on "analyse this video and create a Living Diagram effect", "The Living Diagram", or a request matching what it makes.
 ---
 
 # The Living Diagram
 
-An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of raw footage: small input, finished short. Like every hub orchestration, it analyses first, shows a plan, and edits only after the user approves.
+A Top 10 orchestration in the Video Editing Skills hub. Small input, finished short: 20 to 30 seconds of raw footage in, one effect out. The user asks in plain words: **"Analyse this video and create a Living Diagram effect."** The agent does the rest: analyse first, show a plan, edit only after the user says yes.
 
 ## Skills this orchestration installs
 
@@ -14,14 +14,15 @@ An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of
 - `skills/motion-and-effects/tella-motion-design` (tella-motion-design)
 - `skills/text-and-titles/caption-presets` (caption-presets)
 
-Input: 20 to 30 seconds of you explaining one idea, voice or talking head. Output: your words with the diagram drawing itself as you speak.
-## Workflow
-1. Transcribe and find the one idea. If the clip carries two ideas, split it or pick the stronger.
-2. Storyboard the diagram: which element appears on which word.
-3. Build the diagram sketching in, in the order spoken. Numbers land big on their exact words.
-4. You stay present: corner panel or split, never replaced by the graphic.
-5. Check: sound off, the diagram alone tells the idea. Screen off, the words alone tell it too.
+WHAT IT LOOKS LIKE
+You explain one idea. As you say each part, the diagram DRAWS that part, next to you, in time with your voice. Numbers do not appear, they LAND, big, on the exact word. By the end the whole idea sits on screen, built, and the viewer watched it being built.
+
+THE BUILD
+1. Analyse the clip: find the one idea. Two ideas means split the clip or pick the stronger.
+2. Storyboard the diagram: which element draws on which word.
+3. Build the draw-in, timed to the transcript. You stay on screen, corner or split, never replaced by your own graphic.
+4. Check: sound off, the diagram alone teaches it. Screen off, your words alone teach it.
 
 ## The prompt
 
-Type: `Use the The Living Diagram orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+Type: `Analyse this video and create a Living Diagram effect. Show me your plan before you edit, and only edit after I say yes.`

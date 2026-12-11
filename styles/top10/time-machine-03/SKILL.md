@@ -1,11 +1,11 @@
 ---
 name: time-machine-03-orchestra
-description: Time Machine '03: a complete orchestration for 20 to 30 seconds of raw footage. Parent style: camcorder-old-school variant. Triggers on "time machine '03", or a request matching its input.
+description: Time Machine '03: a Top 10 orchestration in the Video Editing Skills hub, built for 20 to 30 seconds of raw footage. Triggers on "analyse this video and create a Time Machine 03 effect", "Time Machine '03", or a request matching what it makes.
 ---
 
 # Time Machine '03
 
-An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of raw footage: small input, finished short. Like every hub orchestration, it analyses first, shows a plan, and edits only after the user approves.
+A Top 10 orchestration in the Video Editing Skills hub. Small input, finished short: 20 to 30 seconds of raw footage in, one effect out. The user asks in plain words: **"Analyse this video and create a Time Machine 03 effect."** The agent does the rest: analyse first, show a plan, edit only after the user says yes.
 
 ## Skills this orchestration installs
 
@@ -13,14 +13,15 @@ An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of
 - `skills/motion-and-effects/retro-footage-looks` (retro-footage-looks)
 - `skills/motion-and-effects/camera-move-library` (camera-move-library)
 
-Input: any 20 to 30 seconds of raw footage. Output: the same seconds as genuine 2003 home video.
-## Workflow
-1. Era audit: list everything visible that did not exist in 2003. Modern phones, cars, and screens are flagged to the user, cropped out where possible, or the year is moved.
-2. Apply the camcorder HUD: REC dot, running timestamp in camera format, battery icon.
-3. Apply the DV grade: softness, colour bleed, exposure pumping, handheld drift.
-4. Sound stays natural. No modern caption styles: period typeface or none.
-5. Check: freeze any frame. If anything in it postdates 2003, it fails.
+WHAT IT LOOKS LIKE
+Your clip, exactly as a mate would have filmed it in 2003. Timestamp running in the corner. The camera hunts for focus, breathes, wobbles. Colours bleed a little. Nothing, absolutely nothing, from after 2003 survives in frame.
+
+THE BUILD
+1. Era audit: list everything visible that postdates 2003 (phones, cars, screens, logos). Crop it, cover it, or change the year, with the user deciding.
+2. Apply the camcorder HUD and the DV grade: softness, bleed, exposure pumping, handheld drift.
+3. Captions, if any, in a period typeface. Modern captions kill it instantly.
+4. Check: freeze any frame. One modern object and it fails.
 
 ## The prompt
 
-Type: `Use the Time Machine '03 orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+Type: `Analyse this video and create a Time Machine 03 effect. Show me your plan before you edit, and only edit after I say yes.`

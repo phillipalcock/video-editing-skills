@@ -1,11 +1,11 @@
 ---
 name: trailer-in-30-orchestra
-description: Trailer in 30: a complete orchestration for 20 to 30 seconds of raw footage. Parent style: gta-cinematic variant. Triggers on "trailer in 30", or a request matching its input.
+description: The Trailer Cut: a Top 10 orchestration in the Video Editing Skills hub, built for 20 to 30 seconds of raw footage. Triggers on "analyse this video and create a Trailer Cut effect", "The Trailer Cut", or a request matching what it makes.
 ---
 
-# Trailer in 30
+# The Trailer Cut
 
-An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of raw footage: small input, finished short. Like every hub orchestration, it analyses first, shows a plan, and edits only after the user approves.
+A Top 10 orchestration in the Video Editing Skills hub. Small input, finished short: 20 to 30 seconds of raw footage in, one effect out. The user asks in plain words: **"Analyse this video and create a Trailer Cut effect."** The agent does the rest: analyse first, show a plan, edit only after the user says yes.
 
 ## Skills this orchestration installs
 
@@ -14,13 +14,14 @@ An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of
 - `skills/motion-and-effects/tella-transitions` (tella-transitions)
 - `skills/screen-and-graphics/tella-data-callouts` (tella-data-callouts)
 
-Input: 20 to 30 seconds of raw footage with movement in it (walking, driving, a place, a product in motion). Output: the same footage cut like a game trailer.
-## Workflow
-1. Map the footage onto the trailer grammar: wide opener, low tracking moment, close detail, movement peak, slow-motion stop. Flag the slots the footage cannot fill.
-2. Cut at roughly 3 second intervals, grade to teal and pink neon or golden sunset, stat callouts sparingly (speed, place, name).
-3. End on the slow-motion hard stop, lights or motion streaking, fade.
-4. Check: the rhythm never pauses for a talking head longer than one slot.
+WHAT IT LOOKS LIKE
+Your footage, cut like a game trailer. A shot every 3 seconds. Neon or golden grade. Camera always moving: dives, low tracking, push-ins. Then the last shot slams into slow motion and stops dead. Silence. Fade.
+
+THE BUILD
+1. Analyse the clip: map your footage onto the trailer slots (wide opener, low movement, close detail, peak, slow stop). Missing slots are flagged, not faked.
+2. Cut to the grammar, grade to the palette, stat callouts only where they thrill (speed, place, name).
+3. Check: the rhythm never breaks. No shot outstays 3 seconds except the final stop.
 
 ## The prompt
 
-Type: `Use the Trailer in 30 orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+Type: `Analyse this video and create a Trailer Cut effect. Show me your plan before you edit, and only edit after I say yes.`
