@@ -79,39 +79,39 @@ What happens next: you get a style sheet, then a plan of Shorts with timestamps 
 
 ## Way 2: The Top 10 effects
 
-Each effect takes **20 to 30 seconds of raw footage** and returns a finished short. Drop in your clip and type the one sentence under the effect you want.
+Each effect takes **20 to 30 seconds of raw footage** and returns a finished short. Every line below starts by saying where to work: swap **[YOUR FOLDER]** for the folder your video is in, and **[YOUR VIDEO FILE]** for your clip's name. Then type the line as it stands.
 
 **1. The Showcase Effect.** Split screen, 9:16: your proof on top, you claiming it below, hard zooms into the evidence on the key line.
-`Analyse this video and create a Showcase Effect. Show me your plan before you edit.`
+`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Showcase Effect. Show me your plan before you edit.`
 
 **2. The GTA Drop.** Your best frame becomes a painted loading screen, bar filling, then it rips into your clip and MISSION PASSED slams in at the win.
-`Analyse this video and create a GTA Drop effect. Show me your plan before you edit.`
+`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a GTA Drop effect. Show me your plan before you edit.`
 
 **3. The Trailer Cut.** Your footage as a game trailer: a shot every 3 seconds, neon grade, slow-motion dead stop at the end.
-`Analyse this video and create a Trailer Cut effect. Show me your plan before you edit.`
+`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Trailer Cut effect. Show me your plan before you edit.`
 
 **4. Time Machine '03.** Your clip as real 2003 home video: timestamp, focus hunting, wobble, nothing modern left in frame.
-`Analyse this video and create a Time Machine '03 effect. Show me your plan before you edit.`
+`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Time Machine '03 effect. Show me your plan before you edit.`
 
 **5. The Showdown.** Wrong way vs right way in one frame, cross against tick, one word at a time between them.
-`Analyse this video and create a Showdown effect. Show me your plan before you edit.`
+`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Showdown effect. Show me your plan before you edit.`
 
 **6. Drop the Beat.** Every cut lands on the music. Ramps into the drop, slow motion on the big moment.
-`Analyse this video and create a Drop the Beat effect with this track: [TRACK]. Show me the beat map before you edit.`
+`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Drop the Beat effect with this track: [YOUR MUSIC FILE]. Show me the beat map before you edit.`
 
 **7. The Infinite Dive.** The camera dives into the screen inside your screen, level after level, and lands on the reveal.
-`Analyse this video and create an Infinite Dive effect. Show me your plan before you edit.`
+`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create an Infinite Dive effect. Show me your plan before you edit.`
 
 **8. The Living Diagram.** You explain, the diagram draws itself beside you in time with your voice, numbers landing on their words.
-`Analyse this video and create a Living Diagram effect. Show me your plan before you edit.`
+`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Living Diagram effect. Show me your plan before you edit.`
 
 **9. Headline Pop.** You claim it, the real headline slams in above you, and the key number fills the screen on the word you say it.
-`Analyse this video and create a Headline Pop effect. Show me your plan before you edit.`
+`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Headline Pop effect. Show me your plan before you edit.`
 
 **10. Chalk It Up.** Your lesson chalked onto a board as you teach it. The final board is a handout your students keep.
-`Analyse this video and create a Chalk It Up effect. Show me your plan before you edit.`
+`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Chalk It Up effect. Show me your plan before you edit.`
 
-Got a viral video sample too? Add one line to any of the above: `Take the feel from viral-video1.mp4 in this folder.` The effect keeps its shape and takes its pace, captions, and motion from your sample.
+Got a viral video sample in the same folder? Add one line to any of the above: `Take the feel from [YOUR SAMPLE VIDEO FILE].` The effect keeps its shape and takes its pace, captions, and motion from your sample.
 
 ## Way 3: Just ask in plain words
 
