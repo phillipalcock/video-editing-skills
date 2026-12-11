@@ -1,0 +1,30 @@
+---
+name: caption-presets
+description: Named caption treatments locked to word-level timestamps: karaoke word-fill, kinetic bounce, kinetic zoom, pastel word, typewriter HUD, spotlight word. Triggers on a preset name, or "caption style," "animated captions," "karaoke captions."
+---
+
+# Caption Presets
+
+All presets share one foundation: a transcript with word-level timestamps. No preset is timed by eye. If the tool cannot produce word timestamps, transcribe locally with Whisper first.
+
+## The presets
+
+- **Karaoke Pop**: words fill with colour as they are spoken, one phrase per line, the current word biggest. For music, hype, and fast talking.
+- **Kinetic Bounce**: each word lands with a small bounce, key words land harder. For influencer and comedy cuts.
+- **Kinetic Zoom**: the line grows toward the viewer on the emphatic word. For claims and reveals. One zoom per line, maximum.
+- **Pastel Word**: soft colour blocks behind each phrase, calm palette, nothing moves fast. For teaching and sensitive topics.
+- **Typewriter HUD**: monospace type, words appearing as if typed or logged live, cursor blinking at line ends. For agent demos, coding, and documentary.
+- **Spotlight Word**: plain captions, but the load-bearing word is lit in the brand colour and slightly larger. The hub benchmark treatment.
+
+## Settings that apply to every preset
+
+- 1 to 3 words per caption chunk for fast styles, up to a full short phrase for calm styles.
+- Captions sit inside the platform safe zone: never under the TikTok, Reels, or Shorts UI.
+- Contrast is checked on the actual frame behind the caption, not on a black test card.
+- The caption text is the spoken words. Never cleaned up, never summarised. Fix a mis-transcribed word only against the audio.
+
+## Workflow
+
+1. Transcribe with word timestamps. Correct the transcript against the audio for names and technical terms.
+2. Apply the named preset. If none is named, default to Spotlight Word.
+3. Check three chunks: the fastest speech, the quietest speech, and the chunk over the busiest background. Fix chunking and contrast there first; the rest follows.
