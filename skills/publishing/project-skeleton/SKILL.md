@@ -25,3 +25,7 @@ Every hub job, whatever the style, creates this structure in the working folder 
 - `delivery.md` is written as the job goes, not reconstructed at the end. A resumed job (by the user, or a different agent) starts by reading it.
 - The style pack (`style-pack.md`) and glossary live at project root or in `transcripts/` respectively, and are named in `delivery.md` so the next job finds them.
 - When a job finishes, `renders/` may be pruned by the user. Nothing else is deleted by the agent, ever.
+
+## Enforcement
+
+Run `tools/skeleton.py PROJECT_DIR [MEDIA...]` at the start of a job: it creates the folders, writes `files.md` with measured media facts, and starts `delivery.md`. The build reads a `plan.json` (the plan-template shape, extended by the renderer) rather than hard-coding values in a script, so a resumed job reconstructs from files, not from code archaeology. `delivery.md` is written as the job goes; writing it at the end from memory is how deviations get lost.

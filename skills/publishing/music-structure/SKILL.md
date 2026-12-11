@@ -23,3 +23,7 @@ description: Choose and structure music for a Short: tempo against speech, the e
 ## Logging
 
 Track name, source, licence, tempo, and where the lift lands go in the asset log and the delivery notes. Unlogged music does not ship.
+
+## Audition, do not announce
+
+When music is sourced for a job, the user hears options, not descriptions: render a 5-second test of each candidate over the voice and hand over the files. Promising an A/B and delivering one track with a mention of the other is a known failure (run 2). The licence and its attribution burden are stated with the audition, before the user falls in love with a track that obliges a credit line in every post.
