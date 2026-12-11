@@ -5,7 +5,7 @@ description: The Infinite Dive: a Top 10 orchestration in the Video Editing Skil
 
 # The Infinite Dive
 
-A Top 10 orchestration in the Video Editing Skills hub. Small input, finished short: 20 to 30 seconds of raw footage in, one effect out. The user asks in plain words: **"Analyse this video and create a Infinite Dive effect."** The agent does the rest: analyse first, show a plan, edit only after the user says yes.
+A Top 10 orchestration in the Video Editing Skills hub. Small input, finished short: 20 to 30 seconds of raw footage in, one effect out. The user asks in plain words: **"Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Infinite Dive effect."** The agent does the rest: analyse first, show a plan, edit only after the user says yes.
 
 ## Skills this orchestration installs
 
@@ -31,4 +31,4 @@ This orchestration has an exemplar skill. If the user also drops in a viral vide
 
 ## The prompt
 
-Type: `Analyse this video and create a Infinite Dive effect. Show me your plan before you edit, and only edit after I say yes.`
+Type: `Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Infinite Dive effect. Show me your plan before you edit, and only edit after I say yes.`

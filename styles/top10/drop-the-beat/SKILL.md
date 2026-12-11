@@ -5,7 +5,7 @@ description: Drop the Beat: a Top 10 orchestration in the Video Editing Skills h
 
 # Drop the Beat
 
-A Top 10 orchestration in the Video Editing Skills hub. Small input, finished short: 20 to 30 seconds of raw footage in, one effect out. The user asks in plain words: **"Analyse this video and create a Drop the Beat effect."** The agent does the rest: analyse first, show a plan, edit only after the user says yes.
+A Top 10 orchestration in the Video Editing Skills hub. Small input, finished short: 20 to 30 seconds of raw footage in, one effect out. The user asks in plain words: **"Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Drop the Beat effect."** The agent does the rest: analyse first, show a plan, edit only after the user says yes.
 
 ## Skills this orchestration installs
 
@@ -30,4 +30,4 @@ This orchestration has an exemplar skill. If the user also drops in a viral vide
 
 ## The prompt
 
-Type: `Analyse this video and create a Drop the Beat effect. Show me your plan before you edit, and only edit after I say yes.`
+Type: `Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Drop the Beat effect with this track: [YOUR MUSIC FILE]. Show me the beat map and your plan before you edit, and only edit after I say yes.`
