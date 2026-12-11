@@ -28,3 +28,35 @@ Input: a launch recording plus the offer details (what it is, who it is for, the
 
 - No claim, price, deadline, or testimonial is invented. Missing proof is flagged to the user, not filled in.
 - The demo shows the product working. A launch video that only talks about the product is sent back at the plan stage.
+
+## The prompt
+
+Copy this into Claude Code (or your agent), name your recording, and fill in the offer block. The offer block is not optional: the orchestra checks the video against it.
+
+```
+Use the launch orchestra from the video-editing-skills hub on this recording: [FILE NAME, PATH, OR TELLA LINK]
+
+THE OFFER
+- What it is: [PRODUCT OR COURSE NAME AND ONE LINE ON WHAT IT DOES]
+- Who it is for: [AUDIENCE]
+- The one action I want: [FOR EXAMPLE: buy the course / book a call / join the list]
+- Price and deadline, only if I want them stated: [PRICE, DEADLINE, OR "do not state"]
+- Proof I can show: [FOR EXAMPLE: results, numbers, a demo, reviews I have permission to use]
+
+CONTEXT
+This is a launch video for the offer above. Every part of the video points at the one action.
+
+WORKFLOW
+1. Read the hub manifest and install only the skills this style needs. List what you installed.
+2. Plan the shape against my recording: hook in the first 5 seconds, the problem in my audience's words, the product DOING the thing (shown, not described), one piece of proof from the offer block, then the one action. Show me the plan. DO NOT cut anything until I approve it.
+3. Cut and lay out the video: product moments redrawn or animated so they read at phone size, music under the voice and never over it.
+4. Build the end card: the offer, the one action, and where to go, held long enough to act on.
+5. Run the checks, fix what fails, then deliver.
+
+CHECKS BEFORE YOU DELIVER
+- The action in the video is exactly the one action in the offer block.
+- Every claim in the video comes from the offer block or from proof I supplied. No claim, price, deadline, or testimonial has been invented or filled in.
+- The product is shown working. A launch video that only talks about the product goes back to the plan stage.
+
+DELIVER: the video, the exact text of the end card, and one suggested post caption in my voice.
+```

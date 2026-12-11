@@ -65,3 +65,47 @@ For AI tools, agents, and anything made on a screen. Split screen with the demo 
 - The speaker's words stay in their original order. Never reorder sentences to manufacture a hook.
 - Only the user's own recordings, or recordings they confirm they have rights to.
 - Faces, names, or voices of students or minors in the footage are flagged to the user before any clip ships.
+
+## The prompt
+
+Copy this into Claude Code (or your agent), attach or name your video, and change the style line to the variant you want: `agent demo`, `popping text`, `agent style`, `influencer`, or `clean educator`.
+
+```
+Use the viral shorts orchestra from the video-editing-skills hub on this video: [FILE NAME OR PATH]
+
+STYLE: agent demo
+
+CONTEXT
+This is a long video I made and own. I want short vertical clips that each stand alone and send people to the full video.
+
+WORKFLOW
+1. Read the hub manifest and install only the skills this style needs. List what you installed before you do anything else.
+2. Transcribe the whole video and build a moment map with timestamps.
+3. Score every moment: hook in the first 3 seconds, self-contained, one idea, visual proof on screen.
+4. Show me a clip list: start, end, working title, the hook line, and why it works. DO NOT cut anything until I approve the list.
+5. Cut the approved clips at 9:16 and apply the style below.
+6. Run your checks (below), fix what fails, then deliver.
+
+STYLE RULES (agent demo)
+- Split screen: the demo or screen on top, me presenting below. If the demo needs the full frame, put me in a corner panel, never remove the demo.
+- The hook is a claim, and the finished result is already on screen while I say it. First 2 seconds decide everything.
+- Captions: bold white words on a black pill, 1 to 3 words at a time, the load-bearing word highlighted in colour (tool name, number, or the negation).
+- Proof chain, not promises: show the prompt, then the code or settings, then progress (a filling grid, a counter, a log), then the finished result playing.
+- State real numbers and show them on screen: frames, minutes, seconds, resolution. Never round a number into hype.
+- A new visual every 1 to 2 seconds. No shot outstays its point.
+
+CHECKS BEFORE YOU DELIVER
+- Hook lands in the first 3 seconds of every clip.
+- Captions match the words actually spoken, word for word.
+- Every clip makes sense to someone who never sees the long video.
+- No graphic covers the thing being talked about.
+- My words are in their original order. You have not reordered sentences to build a hook.
+
+RULES
+- Only my own recordings, or ones I confirm I have rights to.
+- If a student or a minor appears (face, name, or voice), stop and flag it before shipping that clip.
+
+DELIVER: the clips, a title and description for each, hashtags, and the source timestamp of each clip in the long video.
+```
+
+Swap the style line and the STYLE RULES change with it: **popping text** swaps in word-by-word exploding captions, data callouts for numbers, and no opening title card. **Agent style** swaps in screen callouts, redrawn UI moments, and numbered steps for demos and AI news. **Influencer** swaps in tight auto-cut, punch-in camera moves on the emphatic lines, and one hype transition at the turn of the idea. **Clean educator** swaps in plain captions, a topic title card, callouts only where the screen is discussed, and an end card naming the full video.
