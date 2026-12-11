@@ -22,3 +22,13 @@ A centre crop is how speakers lose their heads. This skill reframes with intent.
 
 - Never upscale a crop beyond 150 percent of its source pixels. A softer wide shot beats a crunchy zoom.
 - The reframe is a separate deliverable. The original ratio master is always kept.
+
+## Low-resolution sources: the fallback layout
+
+The 150 percent upscale limit does not bend for small sources. When the subject panel is too small to fill its slot inside the limit (common with 720p recordings, where a face panel may be only 250 to 400 px wide), do not upscale past the limit and do not ship a crunchy face. Use the fallback:
+
+- The background is the source frame itself, scaled to fill, blurred and darkened.
+- The subject sits in a centred card at its honest size (up to the 150 percent limit), with the style pack's border or shadow.
+- Captions go under the card, in the blurred zone, where nothing competes with them.
+
+The plan states when the fallback is in use and why, before building, so the layout the user approves is the layout that ships.

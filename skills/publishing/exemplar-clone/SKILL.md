@@ -51,3 +51,13 @@ The Shorts, the style sheet, the plan with its timestamps, and the asset log. Th
 - Construction travels, content does not. Never copy the sample's script, jokes, catchphrases, or the creator's persona.
 - Credit the sample's creator in the style sheet.
 - If the sample's style depends on something the user's footage cannot support (a render, a second camera, a location), the plan says so per Short instead of faking it.
+
+## What can and cannot be measured (say which, in the style sheet)
+
+Phase 1 writes its findings to `style-sheet.md` in the project, and every component is labelled one of three ways:
+
+- **Measured**: cut points and shot lengths (frame differences), layout geometry, caption timing and chunk lengths, loudness, tempo. Layout rule: when tiling frames for a contact sheet, annotate each tile's size and the frame's aspect ratio on the sheet. Geometry misread from unlabelled tiles has already cost one run a wrong layout description.
+- **Measured with a method**: easing. First try a masked tracker: isolate caption-coloured pixels (for example white fill with black stroke) and track the bounding box frame by frame, masking out bright picture regions that pollute the band. If the curve still cannot be extracted, write "easing not measurable from this sample" and use the motion-system's named curves. An honest gap beats an invented curve.
+- **Inferred, never measured**: music genre and sound effect types. An agent cannot listen. Spectral and tempo analysis (librosa, or ffmpeg filters) plus anything readable on screen (a visible "lo-fi beat at 120 BPM" line is evidence) may support an inference, and the style sheet labels it inferred. Synthesised replacements built from an inference are labelled as interpretation in the delivery notes.
+
+If the user has the sample's editable project file, ask for it: it settles easing, SFX, and music exactly, and no measurement competes with it.

@@ -1,0 +1,9 @@
+# Media and project work: never commit footage or renders
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+short-*/
+renders/
+exports/

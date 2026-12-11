@@ -20,7 +20,7 @@ Sound is half the motion. These twelve cover nearly every hub edit. If a sound i
 | Sweep down | Fails, mistakes, WASTED moments | The Showdown's wrong side lives here |
 | Paper | Cards, documents, chalk and board moments | Quiet, under everything |
 | Glitch burst | Glitch transitions and titles only | Nowhere else; it dates fast |
-| Room tone | Under everything, always | The recorded room, looped clean; silence under speech sounds dead |
+| Room tone | Under everything, when available | Extract a clean second from the source's own quiet passages and loop it. If the source has no clean passage, skip it and note the skip in the delivery notes. Never synthesise a fake room. |
 
 ## Sourcing
 

@@ -21,3 +21,14 @@ One table, no improvisation. Export from the master timeline at these settings, 
 - Frame rate matches the source. Converting 30 to 60 invents frames and smears motion; the hub does not do it.
 - File names carry the preset: `title__shorts.mp4`, `title__reels.mp4`. A file named `final_v2_REAL.mp4` is a process failure.
 - The loudness numbers are measured on the exported file (see loudness-standard) before anything is called delivered.
+
+## The exact Shorts command (use it, do not improvise)
+
+CRF-only encoding does not meet the bitrate row above; it produces what it produces (one real run came out at 5.5 Mbps against a 16 to 24 target). For Shorts, Reels, and TikTok renders from a master file:
+
+```
+ffmpeg -i master.mp4 -c:v libx264 -b:v 19M -maxrate 24M -bufsize 48M -pix_fmt yuv420p -c:a aac -b:a 320k -ac 2 -ar 48000 out__shorts.mp4
+```
+
+- `-ac 2` is not optional: a mono source upmixed at export changes the peak reading (forcing stereo lowers each channel by about 3 dB). Loudness and true peak are always measured **on the exported stereo file**, and the delivery notes say so.
+- The sample's frame rate in a cloned style is information for the style sheet only. This table decides the export rate: match the source.
