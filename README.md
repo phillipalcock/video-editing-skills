@@ -227,6 +227,8 @@ CHECKS BEFORE YOU DELIVER
 DELIVER: the video, the exact text of the end card, and one suggested post caption in my voice.
 ```
 
+Beyond the six orchestras, the hub carries a **catalogue of 30+ styles** in `styles/STYLES.md`: GTA loading screen and GTA cinematic, old school camcorder, 90s VHS, Y2K digicam, claymation, karaoke pop, glitch, infinite zoom, beat sync, wrong/right split (the teacher favourite), chalkboard classroom, and more. Name any of them and the conductor installs what that style needs.
+
 ## How it is organised
 
 - `orchestrator/` - the conductor. It routes your request to a style and installs what the style needs.

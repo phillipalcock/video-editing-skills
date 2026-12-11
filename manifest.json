@@ -175,6 +175,10 @@
   "tella-launch-video": "skills/publishing/tella-launch-video",
   "tella-changelog-video": "skills/publishing/tella-changelog-video",
   "tella-plan-video": "skills/publishing/tella-plan-video",
-  "tella-anti-slop": "skills/publishing/tella-anti-slop"
+  "tella-anti-slop": "skills/publishing/tella-anti-slop",
+  "camcorder-hud": "skills/motion-and-effects/camcorder-hud",
+  "kaleidoscope": "skills/motion-and-effects/kaleidoscope",
+  "ascii-waveform": "skills/publishing/ascii-waveform",
+  "terrain-sound-visualizer": "skills/publishing/terrain-sound-visualizer"
  }
 }
