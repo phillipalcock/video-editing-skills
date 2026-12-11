@@ -22,6 +22,10 @@ This repository holds skills (single jobs) and styles (orchestras: tested combin
 4. **Hand over to the style.** Follow the style's own SKILL.md in `styles/` from its first step. Every style shows its plan and gets the user's approval before anything renders.
 5. **Log the result.** Note the style used, the skills installed, and the user's verdict in the project notes, so a combination the user liked is the default next time and one they rejected is not proposed again without saying so.
 
+## The Top 10 orchestrations
+
+The hub's front door is the Top 10: ten named orchestrations in `styles/top10/`, each built for 20 to 30 seconds of raw footage. If the user names one (Proof Pop, Loading Screen Legend, Trailer in 30, Time Machine '03, The Showdown, Drop the Beat, The Infinite Dive, The Living Diagram, Headline Machine, Chalk It Up), do not route to a general style: read that orchestration's own SKILL.md, install exactly the skills it lists, and follow its workflow. The `top10` section of `manifest.json` maps each name to its file and its skills.
+
 ## Rules
 
 - Never promise a style can do something its skills cannot do. If no style fits, say so and offer the closest one, labelled as closest.

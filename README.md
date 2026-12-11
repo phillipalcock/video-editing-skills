@@ -63,49 +63,49 @@ You do not need to know any style names. If you can dream it, type it in plain w
 
 If your idea is not on this list, type it anyway in your own words. The conductor's whole job is turning "make it pop" into the right combination of skills.
 
-## The Top 10 orchestras
+## The Top 10 orchestrations
 
-The ten styles worth trying first. Each one says what it makes and the exact words to type.
+Ten named machines. Each one eats **20 to 30 seconds of raw footage** and hands back a finished short. Each is a real orchestration file in this library, so when you name one, Claude installs exactly its skills and follows its steps. These are the ten to put your photos on.
 
-### 1. Viral Shorts: Agent Demo
-Your long video becomes punchy shorts: your screen demo on top, you talking below, big captions with the key word lit up, and proof shown on screen for every claim. The house style of this library.
-Type: `Use the Viral Shorts orchestra, agent demo style, on my video. Analyse it first and show me the clip list before cutting.`
+### 1. Proof Pop
+Your screen demo becomes a split-screen proof short: demo on top, you below, the claim first, the evidence on screen, numbers big.
+Type: `Use the Proof Pop orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
 
-### 2. GTA Loading Screen
-You, your place, or your product as a painted game loading screen, sunset colours and all, then your video opens with a playful game HUD.
-Type: `Use the GTA Loading Screen style on my video. Build the loading screen opening, keep the HUD light, and show me the plan first.`
+### 2. Loading Screen Legend
+You as a painted game loading screen, sunset panels and all, then your clip plays with a cheeky MISSION PASSED at the win.
+Type: `Use the Loading Screen Legend orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
 
-### 3. GTA Cinematic
-Your footage cut like a game trailer: fast shots every 3 seconds, neon grade, and a slow-motion stop at the end.
-Type: `Use the GTA Cinematic style on my video. Map my footage to the trailer shot grammar and show me the map before cutting.`
+### 3. Trailer in 30
+Your footage cut like a game trailer: a shot every 3 seconds, neon grade, slow-motion stop at the end.
+Type: `Use the Trailer in 30 orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
 
-### 4. Old School Camcorder
-Your video as a real early-2000s home video: timestamp in the corner, wobbly handheld feel, autofocus hunting, nothing modern left in frame.
-Type: `Use the Old School Camcorder style on my video, locked to the year 2003. Do the era audit first and show me what fails it.`
+### 4. Time Machine '03
+Any clip becomes genuine 2003 home video: timestamp, wobbly camera, autofocus hunting, nothing modern left in frame.
+Type: `Use the Time Machine '03 orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
 
-### 5. Wrong / Right Split
-The mistake and the fix in the same frame, red cross on one side, green tick on the other. The best teaching format ever made for short video.
-Type: `Use the Wrong Right Split style. Here is my topic: [YOUR TOPIC]. Script it as wrong and right pairs and show me the pairs before building.`
+### 5. The Showdown
+Wrong way and right way in the same frame, red cross against green tick. The teaching format that never misses.
+Type: `Use The Showdown orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
 
-### 6. Beat Sync
-Every cut lands on the music beat. Speed ramps into the drops, slow motion on the big line.
-Type: `Use the Beat Sync style on my video with this track: [TRACK NAME OR FILE]. Show me the beat map before you cut.`
+### 6. Drop the Beat
+Your clip cut so every edit lands on the music: ramps into the drop, slow motion on the big moment.
+Type: `Use the Drop the Beat orchestration on this clip with this track: [TRACK]. Analyse it first, show me the beat map, and edit only after I say yes.`
 
-### 7. Infinite Zoom
-Your video dives into a frame inside the frame inside the frame, forever. Hypnotic, and perfect for reveals.
-Type: `Use the Infinite Zoom style on this clip: [CLIP]. Zoom into [THE THING TO REVEAL] and show me the plan first.`
+### 7. The Infinite Dive
+Your camera dives into the screen inside your screen, deeper and deeper, and lands on the reveal.
+Type: `Use The Infinite Dive orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
 
-### 8. Explainer in Motion
-Your idea explained with diagrams that build themselves as you talk, numbers landing big on the exact word.
-Type: `Use the Explainer orchestra on this script: [PASTE SCRIPT]. Show me the storyboard before you build anything.`
+### 8. The Living Diagram
+You explain one idea, and the diagram draws itself as you speak, numbers landing big on the exact words.
+Type: `Use The Living Diagram orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
 
-### 9. AI News Shorts
-Your long news video becomes one short per story, with the source shown on screen and the key number big. No claim without its proof.
-Type: `Use the AI News Shorts orchestra on my video. Split it into stories and show me the story list before cutting.`
+### 9. Headline Machine
+Thirty seconds of you on one news story becomes a news short with the source on screen and the key number huge.
+Type: `Use the Headline Machine orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
 
-### 10. Chalkboard Classroom
-Your lesson drawn on a chalkboard as you teach it. The board fills up step by step, and the final frame is a handout your students can keep.
-Type: `Use the Chalkboard Classroom style for this lesson: [LESSON TOPIC OR SCRIPT]. Show me the final board plan before you build it.`
+### 10. Chalk It Up
+Your lesson drawn on a chalkboard as you teach it. The final board is a handout your students keep.
+Type: `Use the Chalk It Up orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
 
 ## Two habits that make every clip better
 
