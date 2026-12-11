@@ -63,19 +63,19 @@ One honest boundary: the hub clones **editing**. If a sample's spectacle is gene
 
 ## Way 1: Copy a viral video you love
 
-Put two files in one folder: your raw footage, and a viral video whose editing you want to copy. Open Claude in that folder and paste this:
+Put two files in one folder: your raw footage, and a viral video whose editing you want to clone. Open Claude in that folder and paste this, swapping the two file names in brackets for your own:
 
 ```
-We're going to be working inside this folder. I have my raw footage (tutorial.mp4) and a viral video whose editing style I want to copy (viral-video1.mp4).
+Okay, we're going to be working inside this folder that I've attached. I have my raw footage ([YOUR RAW FOOTAGE FILE]) and a sample of the viral editing style I want you to clone ([YOUR SAMPLE VIDEO FILE]).
 
-First, deeply analyse viral-video1.mp4 and break its editing style down to every exact component: the pacing and cut rhythm, the types of motion graphics, the exact keyframe animations, how smooth they are, the S-curve easing on the keyframes, the sound effects, and the music style. Show me that style sheet.
+First, deeply analyze [YOUR SAMPLE VIDEO FILE] and break its viral editing style down to every exact component: the pacing and cut rhythm, the type of motion graphics, the exact keyframe animations, animation smoothness, S-curve curvature and easing on the keyframes, sound effects, and music style.
 
-Next, analyse tutorial.mp4, the transcript and the visuals, and plan the 10 most viral Shorts we can pull from it. For each Short give me: the exact start and end timestamps, the viral angle, the opening hook, and the full editing plan in the style you extracted. If the footage honestly holds fewer than 10, say so and plan those. Show me the plan and wait for my yes.
+Next, analyze [YOUR RAW FOOTAGE FILE] (both the transcript and the visuals) to identify the most viral Shorts we can pull from it. For each one, map out the exact start/end timestamps, the viral angle, the opening hook, and the full viral editing plan, using the exact editing style you extracted from [YOUR SAMPLE VIDEO FILE].
 
-Then edit the Shorts in that exact style. Put heavy emphasis on the first 3 to 5 seconds of every Short: ultra-high motion, high impact, that is the scroll-stopper. Match the sample's layout rhythm as well as its graphics: how often the layout changes, when it goes full screen, how big the speaker is, and how it ends. Never hold one layout for a whole Short. Give every claim its proof on screen within 2 seconds, full screen where the sample does, and end each Short on its strongest visual. Match the motion graphics and the S-curve smoothness of the original, and choose the best sound effects and music for each edit. When you finish, compare my Shorts against the sample with side-by-side frame grids, score them against the hub's quality rubric, and fix the two weakest points before you deliver. You have my permission to use the internet to source any sound effects, music, or assets you need, as long as they are licensed for use, and keep a list of what you used.
+Then, edit the Shorts in that exact same viral editing style. Put heavy emphasis on the first 3 to 5 seconds of every Short to be ultra-high motion and high impact, because that's the scroll-stopping hook that grabs people. Match every detail of the motion graphics and the S-curve keyframe smoothness, and always choose the best sound effects and music across each edit. You have full permission to use the skills you have, and to use the internet to source any assets, SFX, or music you need.
 ```
 
-What happens next: you get a style sheet, then a plan of up to 10 Shorts with timestamps and hooks. Approve it (or change it), and Claude edits. The style is copied. The words and content are never copied; they are yours.
+What happens next: you get a style sheet, then a plan of Shorts with timestamps and hooks. Approve it (or change it), and Claude edits. The hub's rules ride along automatically: the layout rhythm gets matched, not just the graphics, and the finished Shorts are compared against your sample and scored before delivery. The style is copied. The words and content are never copied; they are yours.
 
 ## Way 2: The Top 10 effects
 
