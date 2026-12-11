@@ -12,8 +12,7 @@ Made by Phillip Alcock (PCA Media), a teacher who makes videos about AI.
 - [Then pick your way in](#then-pick-your-way-in)
 - [What good actually looks like](#what-good-actually-looks-like)
 - [Way 1: Copy a viral video you love](#way-1-copy-a-viral-video-you-love)
-- [Way 2: The Top 10 effects](#way-2-the-top-10-effects)
-- [Way 3: Just ask in plain words](#way-3-just-ask-in-plain-words)
+- [Way 2: Just ask, Claude works it out](#way-2-just-ask-claude-works-it-out)
 - [Two habits that make every clip better](#two-habits-that-make-every-clip-better)
 - [If something goes wrong](#if-something-goes-wrong)
 - [Why the clips come out accurate](#why-the-clips-come-out-accurate)
@@ -41,8 +40,7 @@ That is the whole setup, and you only do it once. From now on, every video is ju
 There are three ways to use the hub. Pick the one that sounds like you:
 
 - **"I have a viral video I wish mine felt like"** → Way 1, below. This is what most people use.
-- **"I want a specific cool effect"** → Way 2, the Top 10 effects. One sentence each.
-- **"I just want clips from my long video"** → Way 3, plain words. No style names needed.
+- **"Just make it good"** → Way 2, plain words. No effect names, no menu: Claude analyses your footage, researches what it needs, sources overlays and assets, picks the right skills, and plans the edit itself.
 
 Whichever way you pick, the same promise holds: **Claude analyses your video first, shows you a plan, and edits nothing until you say yes.**
 
@@ -77,45 +75,13 @@ Then, edit the Shorts in that exact same viral editing style. Put heavy emphasis
 
 What happens next: you get a style sheet, then a plan of Shorts with timestamps and hooks. Approve it (or change it), and Claude edits. The hub's rules ride along automatically: the layout rhythm gets matched, not just the graphics, and the finished Shorts are compared against your sample and scored before delivery. The style is copied. The words and content are never copied; they are yours.
 
-## Way 2: The Top 10 effects
+## Way 2: Just ask, Claude works it out
 
-Each effect takes **20 to 30 seconds of raw footage** and returns a finished short. Every line below starts by saying where to work: swap **[YOUR FOLDER]** for the folder your video is in, and **[YOUR VIDEO FILE]** for your clip's name. Then type the line as it stands.
+No effect names, no menu. Type what you want and Claude works out the rest: it analyses your footage, checks official documentation for anything the job depends on (platform specs, tool behaviour), sources overlays, sound effects, and music from the internet with licences logged, picks the right skills from the hub, and shows you the plan before editing. The one line that does all of it:
 
-**1. The Showcase Effect.** Split screen, 9:16: your proof on top, you claiming it below, hard zooms into the evidence on the key line.
-`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Showcase Effect. Show me your plan before you edit.`
+`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and plan the best Shorts you can make from it. Research what you need, source overlays and assets, use the right skills, and show me your plan before you edit.`
 
-**2. The GTA Drop.** Your best frame becomes a painted loading screen, bar filling, then it rips into your clip and MISSION PASSED slams in at the win.
-`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a GTA Drop effect. Show me your plan before you edit.`
-
-**3. The Trailer Cut.** Your footage as a game trailer: a shot every 3 seconds, neon grade, slow-motion dead stop at the end.
-`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Trailer Cut effect. Show me your plan before you edit.`
-
-**4. Time Machine '03.** Your clip as real 2003 home video: timestamp, focus hunting, wobble, nothing modern left in frame.
-`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Time Machine '03 effect. Show me your plan before you edit.`
-
-**5. The Showdown.** Wrong way vs right way in one frame, cross against tick, one word at a time between them.
-`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Showdown effect. Show me your plan before you edit.`
-
-**6. Drop the Beat.** Every cut lands on the music. Ramps into the drop, slow motion on the big moment.
-`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Drop the Beat effect with this track: [YOUR MUSIC FILE]. Show me the beat map before you edit.`
-
-**7. The Infinite Dive.** The camera dives into the screen inside your screen, level after level, and lands on the reveal.
-`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create an Infinite Dive effect. Show me your plan before you edit.`
-
-**8. The Living Diagram.** You explain, the diagram draws itself beside you in time with your voice, numbers landing on their words.
-`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Living Diagram effect. Show me your plan before you edit.`
-
-**9. Headline Pop.** You claim it, the real headline slams in above you, and the key number fills the screen on the word you say it.
-`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Headline Pop effect. Show me your plan before you edit.`
-
-**10. Chalk It Up.** Your lesson chalked onto a board as you teach it. The final board is a handout your students keep.
-`Work in this folder: [YOUR FOLDER]. Analyse [YOUR VIDEO FILE] and create a Chalk It Up effect. Show me your plan before you edit.`
-
-Got a viral video sample in the same folder? Add one line to any of the above: `Take the feel from [YOUR SAMPLE VIDEO FILE].` The effect keeps its shape and takes its pace, captions, and motion from your sample.
-
-## Way 3: Just ask in plain words
-
-No style names. Type what you want, the hub works out the skills. Copy any of these and make them yours:
+Or be specific. Copy any of these and make them yours:
 
 - **Clips from a long video:** `Turn my long tutorial into viral clips. Analyse it first and show me the best moments before you cut.`
 - **More exciting:** `Make my video more exciting. Add zoom-ins, punch cuts, and motion where it helps, and show me the plan first.`
@@ -154,7 +120,7 @@ Under the styles sits a production layer that runs on every job: transcription w
 ## How the hub is organised
 
 - `orchestrator/` - the conductor. It routes your request to a style and installs what the style needs.
-- `styles/` - one folder per style, each a complete orchestrated workflow, plus the Top 10 effects in `styles/top10/`.
+- `styles/` - one folder per style, each a complete orchestrated workflow. `styles/plan-and-edit/` is the default: no named effect, the agent plans the edit from the footage.
 - `skills/` - the individual skills, organised by job: `clipping`, `cutting`, `text-and-titles`, `screen-and-graphics`, `motion-and-effects`, `publishing`.
 - `manifest.json` - the machine-readable catalogue: every style, the skills it needs, and where they live. Agents read this, not the README.
 - `tools/` - the toolkit: scripts that ship with the hub and run the measurable parts the same way on every machine (doctor check, contact sheets, loudness, caption QA and rendering, sound generation, the plan template).

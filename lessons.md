@@ -2,6 +2,10 @@
 
 What real runs taught this hub. One entry per job, newest first. The rule that each lesson produced lives in the skill it names; this file is the memory of why.
 
+## The Top 10 are deleted (2026-12-11)
+
+Phil's verdict on the named effects: they kind of suck. He is right about the deeper problem: a menu of shapes chosen before the footage is analysed puts the decision in the wrong place, and nine of the ten were never even run. The hub now has one default workflow, plan-and-edit: analyse first, research official documentation for what the job depends on, source overlays and assets online with licences logged, pick the skills the edit needs, plan, build, check. The standards did not move; only the menu went.
+
 ## Run 2: the clone lands, at eight renders' cost (2026-12-11)
 
 The second clone run, with the goodness inventory and clone-qa in force, produced a Short with a median shot under a second and a self-score of 7 to 9 of 10. The quality system worked. The cost was process: eight full renders finding layout faults one at a time, captions re-timed after building from raw word times wrong by up to 0.8s, a stale second hub copy waiting to trap the next session, and a music A/B promised and not delivered.

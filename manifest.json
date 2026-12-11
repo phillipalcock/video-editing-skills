@@ -1,5 +1,5 @@
 {
- "version": "1.2.0",
+ "version": "2.0.0",
  "conductor": "orchestrator/SKILL.md",
  "styles": {
   "viral-shorts": {
@@ -147,6 +147,14 @@
     "beat-map": "skills/cutting/beat-map",
     "tella-transitions": "skills/motion-and-effects/tella-transitions"
    }
+  },
+  "plan-and-edit": {
+   "file": "styles/plan-and-edit/SKILL.md",
+   "needs": [
+    "Raw footage you made or have rights to",
+    "Optional: a sample video whose style you want cloned"
+   ],
+   "default": true
   }
  },
  "skills": {
@@ -243,119 +251,6 @@
   "packaging": "skills/publishing/packaging",
   "results-log": "skills/publishing/results-log",
   "series-bible": "skills/publishing/series-bible"
- },
- "top10": {
-  "proof-pop": {
-   "name": "The Showcase Effect",
-   "file": "styles/top10/proof-pop/SKILL.md",
-   "skills": {
-    "clip-long-form": "skills/clipping/clip-long-form",
-    "tella-screen-callouts": "skills/screen-and-graphics/tella-screen-callouts",
-    "caption-presets": "skills/text-and-titles/caption-presets",
-    "tella-data-callouts": "skills/screen-and-graphics/tella-data-callouts",
-    "preset-stacks": "skills/motion-and-effects/preset-stacks",
-    "tella-anti-slop": "skills/publishing/tella-anti-slop",
-    "exemplar-clone": "skills/publishing/exemplar-clone"
-   }
-  },
-  "loading-screen-legend": {
-   "name": "The GTA Drop",
-   "file": "styles/top10/loading-screen-legend/SKILL.md",
-   "skills": {
-    "tella-title-cards": "skills/text-and-titles/tella-title-cards",
-    "tella-screen-callouts": "skills/screen-and-graphics/tella-screen-callouts",
-    "caption-presets": "skills/text-and-titles/caption-presets",
-    "tella-anti-slop": "skills/publishing/tella-anti-slop",
-    "exemplar-clone": "skills/publishing/exemplar-clone"
-   }
-  },
-  "trailer-in-30": {
-   "name": "The Trailer Cut",
-   "file": "styles/top10/trailer-in-30/SKILL.md",
-   "skills": {
-    "tella-camera-moves": "skills/motion-and-effects/tella-camera-moves",
-    "camera-move-library": "skills/motion-and-effects/camera-move-library",
-    "tella-transitions": "skills/motion-and-effects/tella-transitions",
-    "tella-data-callouts": "skills/screen-and-graphics/tella-data-callouts",
-    "exemplar-clone": "skills/publishing/exemplar-clone"
-   }
-  },
-  "time-machine-03": {
-   "name": "Time Machine '03",
-   "file": "styles/top10/time-machine-03/SKILL.md",
-   "skills": {
-    "camcorder-hud": "skills/motion-and-effects/camcorder-hud",
-    "retro-footage-looks": "skills/motion-and-effects/retro-footage-looks",
-    "camera-move-library": "skills/motion-and-effects/camera-move-library",
-    "exemplar-clone": "skills/publishing/exemplar-clone"
-   }
-  },
-  "the-showdown": {
-   "name": "The Showdown",
-   "file": "styles/top10/the-showdown/SKILL.md",
-   "skills": {
-    "versus-card": "skills/publishing/versus-card",
-    "tella-kinetic-type": "skills/text-and-titles/tella-kinetic-type",
-    "caption-presets": "skills/text-and-titles/caption-presets",
-    "tella-auto-layouts": "skills/cutting/tella-auto-layouts",
-    "exemplar-clone": "skills/publishing/exemplar-clone"
-   }
-  },
-  "drop-the-beat": {
-   "name": "Drop the Beat",
-   "file": "styles/top10/drop-the-beat/SKILL.md",
-   "skills": {
-    "beat-map": "skills/cutting/beat-map",
-    "tella-transitions": "skills/motion-and-effects/tella-transitions",
-    "camera-move-library": "skills/motion-and-effects/camera-move-library",
-    "exemplar-clone": "skills/publishing/exemplar-clone"
-   }
-  },
-  "the-infinite-dive": {
-   "name": "The Infinite Dive",
-   "file": "styles/top10/the-infinite-dive/SKILL.md",
-   "skills": {
-    "droste-zoom": "skills/motion-and-effects/droste-zoom",
-    "zoom-blur": "skills/motion-and-effects/zoom-blur",
-    "tella-camera-moves": "skills/motion-and-effects/tella-camera-moves",
-    "camera-move-library": "skills/motion-and-effects/camera-move-library",
-    "exemplar-clone": "skills/publishing/exemplar-clone"
-   }
-  },
-  "the-living-diagram": {
-   "name": "The Living Diagram",
-   "file": "styles/top10/the-living-diagram/SKILL.md",
-   "skills": {
-    "tella-explainer-graphics": "skills/screen-and-graphics/tella-explainer-graphics",
-    "tella-data-callouts": "skills/screen-and-graphics/tella-data-callouts",
-    "tella-motion-design": "skills/motion-and-effects/tella-motion-design",
-    "caption-presets": "skills/text-and-titles/caption-presets",
-    "exemplar-clone": "skills/publishing/exemplar-clone"
-   }
-  },
-  "headline-machine": {
-   "name": "Headline Pop",
-   "file": "styles/top10/headline-machine/SKILL.md",
-   "skills": {
-    "tella-short": "skills/clipping/tella-short",
-    "clip-long-form": "skills/clipping/clip-long-form",
-    "tella-screen-callouts": "skills/screen-and-graphics/tella-screen-callouts",
-    "tella-data-callouts": "skills/screen-and-graphics/tella-data-callouts",
-    "tella-title-cards": "skills/text-and-titles/tella-title-cards",
-    "exemplar-clone": "skills/publishing/exemplar-clone"
-   }
-  },
-  "chalk-it-up": {
-   "name": "Chalk It Up",
-   "file": "styles/top10/chalk-it-up/SKILL.md",
-   "skills": {
-    "minimal-statements": "skills/text-and-titles/minimal-statements",
-    "tella-title-cards": "skills/text-and-titles/tella-title-cards",
-    "tella-explainer-graphics": "skills/screen-and-graphics/tella-explainer-graphics",
-    "caption-presets": "skills/text-and-titles/caption-presets",
-    "exemplar-clone": "skills/publishing/exemplar-clone"
-   }
-  }
  },
  "production_layer": {
   "always_first": [

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.0 (2026-12-11)
+
+The Top 10 effects are removed, at Phil's direction: they kind of sucked, and a menu makes the user choose a shape before anyone has looked at the footage. In their place, one workflow: `styles/plan-and-edit/`. The agent analyses the footage and any sample, researches what the job needs from official documentation, sources overlays and assets from the internet under the download rule, picks the skills the edit needs, plans, and builds. Named styles remain for anyone who asks by name. The README is down to two ways in: copy a viral video you love, or just ask and Claude works it out.
+
 ## 1.2.0 (2026-12-11)
 
 Built from error log version 2, the run that proved the clone could land (median shot under a second, clone-qa 7 to 9 of 10) and still needed eight renders to get there.
