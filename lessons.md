@@ -2,6 +2,10 @@
 
 What real runs taught this hub. One entry per job, newest first. The rule that each lesson produced lives in the skill it names; this file is the memory of why.
 
+## The second roast: standards are not a studio (2026-12-11)
+
+The hub could describe, measure, and score quality, but the building machinery was re-invented by every agent on every machine, and nine of the Top 10 effects had never been run. Version 1.1.0 answers with hands: a runnable toolkit (contact sheets, loudness, envelope refinement, caption QA and rendering, generated sounds, a synthetic test clip), hook surgery and retention structure for the edit itself, music structure, generated-layer slot recipes, packaging with second-language captions, a results log so scores meet reality, a series bible, a recording guide, consent templates, golden examples, and a changelog.
+
 ## Short 01 judged against its sample (2026-12-11)
 
 The Short was tidy and still not close. Side-by-side frame grids showed why: the sample changed layout every 1 to 2 seconds across six layout types and ended on the artifact itself; the clone held one layout for 21 seconds, with a small face, a small unreadable proof card, and a plain text end card. The mechanics were cloned; the persuasion was not.

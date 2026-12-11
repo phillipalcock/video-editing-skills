@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": "1.1.0",
  "conductor": "orchestrator/SKILL.md",
  "styles": {
   "viral-shorts": {
@@ -235,7 +235,14 @@
   "export-presets": "skills/publishing/export-presets",
   "frame-grid-qa": "skills/publishing/frame-grid-qa",
   "project-skeleton": "skills/publishing/project-skeleton",
-  "clone-qa": "skills/publishing/clone-qa"
+  "clone-qa": "skills/publishing/clone-qa",
+  "hook-surgery": "skills/clipping/hook-surgery",
+  "retention-structure": "skills/clipping/retention-structure",
+  "music-structure": "skills/publishing/music-structure",
+  "generated-layer": "skills/screen-and-graphics/generated-layer",
+  "packaging": "skills/publishing/packaging",
+  "results-log": "skills/publishing/results-log",
+  "series-bible": "skills/publishing/series-bible"
  },
  "top10": {
   "proof-pop": {

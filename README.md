@@ -29,7 +29,7 @@ Made by Phillip Alcock (PCA Media), a teacher who makes videos about AI.
 **2. Paste this, word for word:**
 
 ```
-Set up the Video Editing Skills hub. Clone https://github.com/phillipalcock/video-editing-skills into a subfolder called hub inside this folder (my videos are already here; do not move, rename, or overwrite anything). Read hub/README.md and hub/manifest.json, run hub/tools/doctor.py and tell me what it reports, then tell me when you are ready. Do not edit anything yet.
+Set up the Video Editing Skills hub. Clone https://github.com/phillipalcock/video-editing-skills into a subfolder called hub inside this folder (my videos are already here; do not move, rename, or overwrite anything). If a hub subfolder already exists, pull the latest version of it instead. Read hub/README.md and hub/manifest.json, run hub/tools/doctor.py and tell me what it reports, then tell me when you are ready. Do not edit anything yet.
 ```
 
 **3. Wait** until Claude says it is ready. It will also tell you what the doctor check found: your machine's transcription speed route, so there are no surprises mid-job.
@@ -156,7 +156,9 @@ Under the styles sits a production layer that runs on every job: transcription w
 - `styles/` - one folder per style, each a complete orchestrated workflow, plus the Top 10 effects in `styles/top10/`.
 - `skills/` - the individual skills, organised by job: `clipping`, `cutting`, `text-and-titles`, `screen-and-graphics`, `motion-and-effects`, `publishing`.
 - `manifest.json` - the machine-readable catalogue: every style, the skills it needs, and where they live. Agents read this, not the README.
-- `tools/` - small scripts that ship with the hub: `doctor.py` checks your machine at setup, and `plan-template.json` is the plan format builds are written from.
+- `tools/` - the toolkit: scripts that ship with the hub and run the measurable parts the same way on every machine (doctor check, contact sheets, loudness, caption QA and rendering, sound generation, the plan template).
+- `docs/` - `RECORDING.md` (record it right, the cheapest quality there is) and `CONSENT.md` (the educator checklist and release wording).
+- `examples/` - golden examples for calibrating quality, and a five-minute test project to verify a fresh setup.
 - `lessons.md` - what real runs taught the hub, appended after every job.
 - `SOURCES.md` - where every skill came from and its licence.
 
