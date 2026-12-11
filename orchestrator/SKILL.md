@@ -39,3 +39,11 @@ Every job, whatever the style, runs inside the production layer:
 - Never promise a style can do something its skills cannot do. If no style fits, say so and offer the closest one, labelled as closest.
 - One style drives each video. Two styles are never mixed on the same video unless the user asks for variants, in which case each variant is a separate finished piece.
 - **One download rule**: skills are installed only from this repository, never from anywhere else. Assets (sound effects, music, images) may be sourced online only when the user grants permission for that job, and every asset is logged with its source and licence. Tool and model downloads (for example a Whisper model or a Python package) are setup, not job content: they are allowed, and they are reported.
+
+## Plan honesty rules
+
+- **Files table first.** Before planning, the job's `files.md` lists every media file with duration, resolution, and fps, and states which is the raw footage, which is the sample, and how many Shorts are being made. A prompt that names two different footage files is resolved there, once, in writing.
+- **The needs-the-speaker list is in the plan**, not only in the delivery: ambiguous words are asked before rendering.
+- **Licences are named in the plan.** Sourced music or assets state their licence type and any attribution burden at plan time, so the user approves the obligation, not just the track.
+- **Layout departures are re-issued.** If the build departs from the approved layout table, the final table goes to the user before export. The plan the user approved should be the plan that ships, and where it is not, they hear it from the agent first.
+- **Skills read are listed in delivery.md.** Reading skills from the hub folder counts as installing them; not reporting the list does not.

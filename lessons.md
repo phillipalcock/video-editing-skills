@@ -2,6 +2,13 @@
 
 What real runs taught this hub. One entry per job, newest first. The rule that each lesson produced lives in the skill it names; this file is the memory of why.
 
+## Run 2: the clone lands, at eight renders' cost (2026-12-11)
+
+The second clone run, with the goodness inventory and clone-qa in force, produced a Short with a median shot under a second and a self-score of 7 to 9 of 10. The quality system worked. The cost was process: eight full renders finding layout faults one at a time, captions re-timed after building from raw word times wrong by up to 0.8s, a stale second hub copy waiting to trap the next session, and a music A/B promised and not delivered.
+
+- Version 1.2.0 answers with the renderer and the layout test sheet (faults found in one image, not eight renders), envelope refinement before planning, a doctor check for duplicate hub copies, and plan-honesty rules in the conductor.
+- The rubric itself was corrected by the run: dead space defined, a hook branch for footage with no showable result, and sound scored unverified rather than zero when the agent cannot listen.
+
 ## The second roast: standards are not a studio (2026-12-11)
 
 The hub could describe, measure, and score quality, but the building machinery was re-invented by every agent on every machine, and nine of the Top 10 effects had never been run. Version 1.1.0 answers with hands: a runnable toolkit (contact sheets, loudness, envelope refinement, caption QA and rendering, generated sounds, a synthetic test clip), hook surgery and retention structure for the edit itself, music structure, generated-layer slot recipes, packaging with second-language captions, a results log so scores meet reality, a series bible, a recording guide, consent templates, golden examples, and a changelog.

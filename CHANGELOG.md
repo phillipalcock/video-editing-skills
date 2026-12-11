@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.2.0 (2026-12-11)
+
+Built from error log version 2, the run that proved the clone could land (median shot under a second, clone-qa 7 to 9 of 10) and still needed eight renders to get there.
+
+- The renderer ships: render_plan.py builds a Short from plan.json (split, face, proof layouts, measured crops, S-curve pushes, caption sprites), layout_test.py catches layout faults in one sheet before any full render, mix.py carries the working loudness chain, measure_cuts.py and measure_zoom.py measure samples honestly (chance baselines, feature-tracked zoom), skeleton.py enforces the project structure and the files table.
+- clone-qa: dead space defined, a no-result-footage hook branch, sound scored unverified instead of zero when the agent cannot listen.
+- reframe-vertical: the user-approved upscale path, the crop-edge rule. motion-system: pushes on legible text capped at 2 percent. caption-presets: chunk 1 at 0.0s, caption gaps in proof layouts.
+- exemplar-clone evidence standards: chance baselines, zoom measurement, on-screen music text is not evidence, geometry measured on this file.
+- Plan honesty in the conductor: files table first, needs-the-speaker in the plan, licences named at plan time, layout departures re-issued, skills read listed in delivery.md. Music auditions are rendered, not announced.
+- doctor.py warns about a second hub copy. Plan template carries unusable ranges, needs-the-speaker, licence and attribution, and upscale approval fields.
+
 ## 1.1.0 (2026-12-11)
 
 Built from the second roast: the hub was a standards body, now it ships hands.

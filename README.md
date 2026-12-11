@@ -144,6 +144,7 @@ Your idea not on the list? Type it anyway. Turning "make it pop" into the right 
 - **The style is not what you meant.** Name the effect or drop in a sample video. Plain descriptions drift; examples do not.
 - **A name or word is wrong in the captions.** Say which word. The transcript gets fixed in the project's glossary, and that fix applies to every clip after it.
 - **The clip feels slow.** Type: `Tighten it: cut the silences and fillers, keep my meaning exactly.` The hub's cut rules do the rest.
+- **Claude seems to be following old rules.** You may have two copies of the hub: an old one at your folder root and the current one in `hub/`. The doctor check warns about this. Archive the old copy and work from one hub.
 - **A render is taking forever, or you want to see it before committing.** Type: `Render only the first 5 seconds and show me the frame grid.` A cheap test render catches layout, caption, and hook problems before a full render spends your time.
 
 ## Why the clips come out accurate
