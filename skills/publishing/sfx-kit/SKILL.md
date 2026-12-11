@@ -24,6 +24,8 @@ Sound is half the motion. These twelve cover nearly every hub edit. If a sound i
 
 ## Sourcing
 
+- **First choice: generate them.** `python tools/synth_sfx.py sfx` writes the kit as WAV files from recipes in the repo: identical on every machine, no licence questions, no downloads. Reach for a library only when a generated sound is not good enough for the moment, and log why.
+
 - Use openly licensed or platform library sounds (for example the YouTube Audio Library, Pixabay, or Freesound with its licence terms followed per file). Log every sound in the project's asset log: file, source, licence.
 - Levels: SFX sit 8 to 14 dB under the voice, except the thud and the riser peak, which may touch the voice level for their moment only.
 - Never ship a sound you cannot name the source of. "Found it online" is not a source.
