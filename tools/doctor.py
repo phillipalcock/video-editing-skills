@@ -66,5 +66,16 @@ def main():
         print("windows note: call the Whisper Python API with PYTHONIOENCODING=utf-8; the whisper CLI can crash on --help under cp1252.")
     print("aligner:", "whisperx or stable-ts if installed, else large-v3 word timestamps plus envelope refinement (see skills/cutting/word-align)")
 
+def check_second_hub():
+    """Warn if another hub copy sits beside or above this one (run 2, N1)."""
+    import os
+    here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    for cand in [os.path.dirname(here), os.getcwd()]:
+        if os.path.abspath(cand) == os.path.abspath(here):
+            continue
+        if os.path.exists(os.path.join(cand, "manifest.json")) and os.path.isdir(os.path.join(cand, "orchestrator")):
+            print(f"WARNING: a second hub copy was found at {cand}. Sessions started there read stale rules. Archive or delete one copy, and work from a single hub.")
+
 if __name__ == "__main__":
     main()
+    check_second_hub()

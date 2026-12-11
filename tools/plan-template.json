@@ -1,22 +1,82 @@
 {
   "project": "short-01",
-  "source": "tutorial.mp4",
-  "sample": "viral-video1.mp4",
+  "files": {
+    "raw_footage": "[YOUR RAW FOOTAGE FILE]",
+    "sample": "[YOUR SAMPLE VIDEO FILE]",
+    "shorts_wanted": 1
+  },
   "style": "viral-shorts",
   "top10_effect": null,
   "caption_pace_mode": "exemplar-pace",
   "fps": 30,
-  "ranges": [
-    { "id": "part-1", "start": 0.0, "end": 0.0, "role": "hook | proof | story | payoff" }
+  "geometry_measured_on": "frame numbers the rects below were measured from; never carry numbers from another job",
+  "unusable_ranges": [
+    {
+      "start": 0.0,
+      "end": 0.0,
+      "reason": "layout animating / ghost overlay / other"
+    }
+  ],
+  "needs_the_speaker": [
+    {
+      "at": 0.0,
+      "transcript_says": "",
+      "might_be": "",
+      "confidence": 0.0
+    }
+  ],
+  "segments": [
+    {
+      "source": "[YOUR RAW FOOTAGE FILE]",
+      "start": 0.0,
+      "end": 0.0,
+      "layout": "split | face | proof",
+      "proof_rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "face_rect": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "push": 1.0,
+      "upscale_factor": 1.0,
+      "upscale_approved": false
+    }
   ],
   "captions": [
-    { "start": 0.0, "end": 0.0, "lines": ["line one", "line two"], "highlight": "KEYWORD" }
+    {
+      "start": 0.0,
+      "end": 0.8,
+      "lines": [
+        "line one"
+      ],
+      "highlight": "KEYWORD"
+    }
   ],
   "events": [
-    { "at": 0.0, "type": "zoom-in | badge | card | cut", "target": "what it acts on", "end": "next-cut" }
+    {
+      "at": 0.0,
+      "type": "zoom-in | badge | card | cut",
+      "target": "what it acts on",
+      "end": "next-cut"
+    }
   ],
-  "end_card": { "text": "", "url": "" },
+  "end_card": {
+    "text": "",
+    "url": ""
+  },
   "assets": [
-    { "file": "", "source": "", "licence": "" }
-  ]
+    {
+      "file": "",
+      "source": "",
+      "licence": "",
+      "attribution_required": ""
+    }
+  ],
+  "layout_table_reissued_if_changed": true
 }
