@@ -1,40 +1,53 @@
 # Video Editing Skills
 
-**You record a long video. Claude turns it into shorts. You just type what you want.**
+**You record. Claude edits. You just type what you want.**
 
-No editing software to learn. No timeline. No rendering settings. You open Claude, paste two messages, and approve a plan. That is the whole skill.
+No editing software to learn. No timeline. No render settings. You open Claude, paste one setup message, drop in a video, approve a plan, and get finished clips back with titles and descriptions written for you.
 
 Made by Phillip Alcock (PCA Media), a teacher who makes videos about AI.
 
-## Do this, exactly
+## Contents
 
-**1. Open Claude Code.** (The Claude desktop app works too.) Open it in any folder on your computer. An empty folder is perfect.
+- [Start here: setup (2 minutes, once)](#start-here-setup-2-minutes-once)
+- [Then pick your way in](#then-pick-your-way-in)
+- [Way 1: Copy a viral video you love](#way-1-copy-a-viral-video-you-love)
+- [Way 2: The Top 10 effects](#way-2-the-top-10-effects)
+- [Way 3: Just ask in plain words](#way-3-just-ask-in-plain-words)
+- [Two habits that make every clip better](#two-habits-that-make-every-clip-better)
+- [If something goes wrong](#if-something-goes-wrong)
+- [Why the clips come out accurate](#why-the-clips-come-out-accurate)
+- [How the hub is organised](#how-the-hub-is-organised)
+- [What you need](#what-you-need)
+- [For educators](#for-educators)
+- [Licence](#licence)
 
-**2. Type this, word for word, and press enter:**
+## Start here: setup (2 minutes, once)
+
+**1. Open Claude Code** (the Claude desktop app works too) in any folder on your computer. An empty folder is perfect.
+
+**2. Paste this, word for word:**
 
 ```
 Set up the Video Editing Skills hub. Clone https://github.com/phillipalcock/video-editing-skills into this folder, read the README and manifest.json, and tell me when you are ready. Do not edit anything yet.
 ```
 
-Wait until Claude says it is ready. You only ever do this step once.
+**3. Wait** until Claude says it is ready.
 
-**3. Give Claude your video.** Drag the video file into the chat. Or type where it is, like `the video is on my Desktop, it is called lesson.mp4`.
+That is the whole setup, and you only do it once. From now on, every video is just: drop the video in, type what you want, approve the plan, get your clips.
 
-**4. Type the name of the style you want.** Pick one from the Top 10 below, and type a message like this one:
+## Then pick your way in
 
-```
-Use the Viral Shorts orchestra, agent demo style, on my video. Analyse the video first, then show me your plan before you edit anything.
-```
+There are three ways to use the hub. Pick the one that sounds like you:
 
-**5. Say yes to the plan.** Claude shows you the clips it found and what it will do. Type `yes`, or type what you want changed. Nothing is made before you say yes.
+- **"I have a viral video I wish mine felt like"** → Way 1, below. This is what most people use.
+- **"I want a specific cool effect"** → Way 2, the Top 10 effects. One sentence each.
+- **"I just want clips from my long video"** → Way 3, plain words. No style names needed.
 
-**6. Post your clips.** Claude hands back finished clips with titles and descriptions written for you.
+Whichever way you pick, the same promise holds: **Claude analyses your video first, shows you a plan, and edits nothing until you say yes.**
 
-That is it. Setup once, then every video after that is steps 3 to 6.
+## Way 1: Copy a viral video you love
 
-## The prompt people actually use
-
-Most people do not start with a style name. They start with two files: their raw footage, and a viral video they wish theirs felt like. Put both in one folder, open Claude in that folder, and paste this:
+Put two files in one folder: your raw footage, and a viral video whose editing you want to copy. Open Claude in that folder and paste this:
 
 ```
 We're going to be working inside this folder. I have my raw footage (tutorial.mp4) and a viral video whose editing style I want to copy (viral-video1.mp4).
@@ -46,97 +59,84 @@ Next, analyse tutorial.mp4, the transcript and the visuals, and plan the 10 most
 Then edit the Shorts in that exact style. Put heavy emphasis on the first 3 to 5 seconds of every Short: ultra-high motion, high impact, that is the scroll-stopper. Match the motion graphics and the S-curve smoothness of the original, and choose the best sound effects and music for each edit. You have my permission to use the internet to source any sound effects, music, or assets you need, as long as they are licensed for use, and keep a list of what you used.
 ```
 
-That one prompt is the whole hub working at full power: analysis first, a plan you approve, then edits in a cloned style with hooks built like they matter. Every Top 10 effect below also works this way: name the effect, drop in a viral video sample if you have one, and the effect takes its feel from your sample.
+What happens next: you get a style sheet, then a plan of up to 10 Shorts with timestamps and hooks. Approve it (or change it), and Claude edits. The style is copied. The words and content are never copied; they are yours.
 
-## Just ask for things like this
+## Way 2: The Top 10 effects
 
-You do not need to know any style names. If you can dream it, type it in plain words and the hub works out which skills and motions to use. Zoom-ins, flashing cuts, words that pop, diagrams that draw themselves: that is the hub's problem, not yours. Start with sentences like these:
+Each effect takes **20 to 30 seconds of raw footage** and returns a finished short. Drop in your clip and type the one sentence under the effect you want.
 
-1. **Turn my long tutorial into viral clips.**
-   Type: `Turn my long tutorial into viral clips. Analyse it first and show me the best moments before you cut.`
-2. **Make my video look exciting.** Zoom-ins on the good lines, fast cuts, things moving when I talk.
-   Type: `Make my video more exciting. Add zoom-ins, punch cuts, and motion where it helps, and show me the plan first.`
-3. **Add teaching motion to my tutorial.** Diagrams that build as I explain, numbers that pop when I say them.
-   Type: `Add educational motion pieces to my tutorial: diagrams that build as I talk, and my key numbers shown big.`
-4. **Tidy up me talking.** Cut my mistakes, my ums, and the dead air.
-   Type: `Clean up my talking video. Show me the mistakes you found before you cut any of them.`
-5. **Turn my news video into shorts.** One story per clip, with the source on screen.
-   Type: `Turn my AI news video into one short per story, with the source shown on screen.`
-6. **Make it look like a game, an old camera, or a chalkboard.**
-   Type: `Make my video look like a GTA loading screen.` (Or: `an old 2003 camcorder`, or `a chalkboard lesson`.)
-7. **Show the wrong way and the right way together.**
-   Type: `Show the wrong way and the right way side by side for this topic: [YOUR TOPIC].`
-8. **Cut it to the music.** Every cut on the beat.
-   Type: `Cut my video to the beat of this song: [SONG OR FILE]. Show me the beat map first.`
-9. **Put big popping captions on it.** The important word lights up.
-   Type: `Add popping captions to my video, with the key word highlighted in colour.`
-10. **Zoom into my screen where it matters,** so people on phones can actually see what I clicked.
-    Type: `Zoom into the important parts of my screen and label them, so it is easy to follow on a phone.`
-11. **Make my podcast a video.** A moving waveform, captions, something to look at.
-    Type: `Turn my podcast audio into a video with a moving waveform and captions.`
-12. **Copy a clip you love.** Drop in the clip and type:
-    `Copy the editing style of this viral video: its pace, captions, and motion. Make my video feel like it. Do not copy its words.`
+**1. The Showcase Effect.** Split screen, 9:16: your proof on top, you claiming it below, hard zooms into the evidence on the key line.
+`Analyse this video and create a Showcase Effect. Show me your plan before you edit.`
 
-If your idea is not on this list, type it anyway in your own words. The conductor's whole job is turning "make it pop" into the right combination of skills.
+**2. The GTA Drop.** Your best frame becomes a painted loading screen, bar filling, then it rips into your clip and MISSION PASSED slams in at the win.
+`Analyse this video and create a GTA Drop effect. Show me your plan before you edit.`
 
-## The Top 10 orchestrations
+**3. The Trailer Cut.** Your footage as a game trailer: a shot every 3 seconds, neon grade, slow-motion dead stop at the end.
+`Analyse this video and create a Trailer Cut effect. Show me your plan before you edit.`
 
-Ten effects. Each one eats **20 to 30 seconds of raw footage** and hands back a finished short. You never learn their settings. You connect the hub, drop in a clip, and type one sentence: **"Analyse this video and create a [name] effect."** Each effect below is a real orchestration file in this library, so naming it installs exactly its skills and follows its steps.
+**4. Time Machine '03.** Your clip as real 2003 home video: timestamp, focus hunting, wobble, nothing modern left in frame.
+`Analyse this video and create a Time Machine '03 effect. Show me your plan before you edit.`
 
-### 1. The Showcase Effect
-Split screen, 9:16. Your proof on top, you claiming it below. On the key line the top zooms hard into the evidence.
-Type: `Analyse this video and create a Showcase Effect. Show me your plan before you edit.`
+**5. The Showdown.** Wrong way vs right way in one frame, cross against tick, one word at a time between them.
+`Analyse this video and create a Showdown effect. Show me your plan before you edit.`
 
-### 2. The GTA Drop
-Your best frame becomes a painted loading screen, bar filling, then it rips into your clip and MISSION PASSED slams in at the win.
-Type: `Analyse this video and create a GTA Drop effect. Show me your plan before you edit.`
+**6. Drop the Beat.** Every cut lands on the music. Ramps into the drop, slow motion on the big moment.
+`Analyse this video and create a Drop the Beat effect with this track: [TRACK]. Show me the beat map before you edit.`
 
-### 3. The Trailer Cut
-Your footage as a game trailer: a shot every 3 seconds, neon grade, slow-motion dead stop at the end.
-Type: `Analyse this video and create a Trailer Cut effect. Show me your plan before you edit.`
+**7. The Infinite Dive.** The camera dives into the screen inside your screen, level after level, and lands on the reveal.
+`Analyse this video and create an Infinite Dive effect. Show me your plan before you edit.`
 
-### 4. Time Machine '03
-Your clip as real 2003 home video: timestamp, focus hunting, wobble, and nothing modern left in frame.
-Type: `Analyse this video and create a Time Machine '03 effect. Show me your plan before you edit.`
+**8. The Living Diagram.** You explain, the diagram draws itself beside you in time with your voice, numbers landing on their words.
+`Analyse this video and create a Living Diagram effect. Show me your plan before you edit.`
 
-### 5. The Showdown
-Wrong way vs right way in one frame, cross against tick, one word at a time between them.
-Type: `Analyse this video and create a Showdown effect. Show me your plan before you edit.`
+**9. Headline Pop.** You claim it, the real headline slams in above you, and the key number fills the screen on the word you say it.
+`Analyse this video and create a Headline Pop effect. Show me your plan before you edit.`
 
-### 6. Drop the Beat
-Every cut lands on the music. Ramps into the drop, slow motion on the big moment.
-Type: `Analyse this video and create a Drop the Beat effect with this track: [TRACK]. Show me the beat map before you edit.`
+**10. Chalk It Up.** Your lesson chalked onto a board as you teach it. The final board is a handout your students keep.
+`Analyse this video and create a Chalk It Up effect. Show me your plan before you edit.`
 
-### 7. The Infinite Dive
-The camera dives into the screen inside your screen, level after level, and lands on the reveal.
-Type: `Analyse this video and create an Infinite Dive effect. Show me your plan before you edit.`
+Got a viral video sample too? Add one line to any of the above: `Take the feel from viral-video1.mp4 in this folder.` The effect keeps its shape and takes its pace, captions, and motion from your sample.
 
-### 8. The Living Diagram
-You explain, the diagram draws itself beside you in time with your voice, numbers landing on their words.
-Type: `Analyse this video and create a Living Diagram effect. Show me your plan before you edit.`
+## Way 3: Just ask in plain words
 
-### 9. Headline Pop
-You claim it, the real headline slams in above you, and the key number fills the screen on the word you say it.
-Type: `Analyse this video and create a Headline Pop effect. Show me your plan before you edit.`
+No style names. Type what you want, the hub works out the skills. Copy any of these and make them yours:
 
-### 10. Chalk It Up
-Your lesson chalked onto a board as you teach it. The final board is a handout your students keep.
-Type: `Analyse this video and create a Chalk It Up effect. Show me your plan before you edit.`
+- **Clips from a long video:** `Turn my long tutorial into viral clips. Analyse it first and show me the best moments before you cut.`
+- **More exciting:** `Make my video more exciting. Add zoom-ins, punch cuts, and motion where it helps, and show me the plan first.`
+- **Teaching motion:** `Add educational motion pieces to my tutorial: diagrams that build as I talk, and my key numbers shown big.`
+- **Tidy talking head:** `Clean up my talking video. Show me the mistakes you found before you cut any of them.`
+- **News into shorts:** `Turn my AI news video into one short per story, with the source shown on screen.`
+- **A look:** `Make my video look like a GTA loading screen.` (Or `an old 2003 camcorder`, or `a chalkboard lesson`.)
+- **Wrong vs right:** `Show the wrong way and the right way side by side for this topic: [YOUR TOPIC].`
+- **Cut to music:** `Cut my video to the beat of this song: [SONG OR FILE]. Show me the beat map first.`
+- **Captions:** `Add popping captions to my video, with the key word highlighted in colour.`
+- **Screen zooms:** `Zoom into the important parts of my screen and label them, so it is easy to follow on a phone.`
+- **Podcast to video:** `Turn my podcast audio into a video with a moving waveform and captions.`
+- **Copy a style:** `Copy the editing style of this viral video: its pace, captions, and motion. Make my video feel like it. Do not copy its words.`
+
+Your idea not on the list? Type it anyway. Turning "make it pop" into the right combination of skills is the conductor's whole job.
 
 ## Two habits that make every clip better
 
-**Always make Claude analyse your video first.** Every prompt in this library starts with analysis: transcribe it, find the strongest moments, say why they are strong, then propose the plan. An agent that has studied your video cuts your best moments. One that has not, guesses.
+**Analyse first, always.** Every prompt above starts with analysis for a reason: an agent that has studied your video cuts your best moments. One that has not, guesses.
 
-**Use a viral video sample when you have one.** Drop in a clip you love, named something simple like `viral-video1.mp4`, and type: `Copy the editing style of viral-video1.mp4: its pace, its captions, its motion, and how it shows proof. Do not copy its words.` This library has a built-in standard (an AI building a 3D animation on screen, result visible in the first 2 seconds, proof for every claim), but your own sample always wins.
+**Bring a sample when you can.** A clip you love, named something simple like `viral-video1.mp4`, beats any description of a style. The hub has a built-in quality standard (result on screen in the first 2 seconds, proof for every claim), but your sample always wins.
 
-## Built to be accurate, not just pretty
+## If something goes wrong
 
-Under the styles sits a production layer that runs on every job: transcription with word-level timestamps and a correction pass (so cuts and captions land on the real words), cutting rules with real numbers, caption readability limits, motion curves with actual easing values, a sound kit and a loudness standard, export presets per platform, and a frame-by-frame final check on the exported file. You never see most of it. You just get clips that are right.
+- **Claude started editing without a plan.** Stop it and type: `Stop. Show me the plan first and wait for my yes.` Every workflow in this hub is plan-first; an edit without a plan is off-script.
+- **The style is not what you meant.** Name the effect or drop in a sample video. Plain descriptions drift; examples do not.
+- **A name or word is wrong in the captions.** Say which word. The transcript gets fixed in the project's glossary, and that fix applies to every clip after it.
+- **The clip feels slow.** Type: `Tighten it: cut the silences and fillers, keep my meaning exactly.` The hub's cut rules do the rest.
 
-## How it is organised
+## Why the clips come out accurate
+
+Under the styles sits a production layer that runs on every job: transcription with word-level timestamps and a correction pass, so cuts and captions land on the real words; cutting rules with real numbers; caption readability limits; motion curves with actual easing values; a sound kit and a loudness standard; export presets per platform; and a frame-by-frame final check on the exported file. You never see most of it. You just get clips that are right.
+
+## How the hub is organised
 
 - `orchestrator/` - the conductor. It routes your request to a style and installs what the style needs.
-- `styles/` - one folder per style, each a complete orchestrated workflow.
+- `styles/` - one folder per style, each a complete orchestrated workflow, plus the Top 10 effects in `styles/top10/`.
 - `skills/` - the individual skills, organised by job: `clipping`, `cutting`, `text-and-titles`, `screen-and-graphics`, `motion-and-effects`, `publishing`.
 - `manifest.json` - the machine-readable catalogue: every style, the skills it needs, and where they live. Agents read this, not the README.
 - `SOURCES.md` - where every skill came from and its licence.
