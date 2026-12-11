@@ -1,0 +1,22 @@
+{
+  "project": "short-01",
+  "source": "tutorial.mp4",
+  "sample": "viral-video1.mp4",
+  "style": "viral-shorts",
+  "top10_effect": null,
+  "caption_pace_mode": "exemplar-pace",
+  "fps": 30,
+  "ranges": [
+    { "id": "part-1", "start": 0.0, "end": 0.0, "role": "hook | proof | story | payoff" }
+  ],
+  "captions": [
+    { "start": 0.0, "end": 0.0, "lines": ["line one", "line two"], "highlight": "KEYWORD" }
+  ],
+  "events": [
+    { "at": 0.0, "type": "zoom-in | badge | card | cut", "target": "what it acts on", "end": "next-cut" }
+  ],
+  "end_card": { "text": "", "url": "" },
+  "assets": [
+    { "file": "", "source": "", "licence": "" }
+  ]
+}
