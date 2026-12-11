@@ -17,3 +17,7 @@ Captions are checked, not admired. This pass runs on every captioned delivery.
 ## Report
 
 One line per check: pass, or the timestamps that failed and what was fixed. Captions that were not QA'd are labelled as such in the delivery. Silence about captions is not a pass.
+
+## Which onsets count as evidence
+
+An energy onset does not know which word it belongs to, and slurred speech produces onsets that mislead. Rank the evidence: silence gaps and speech-run onsets are strong (a caption starting inside a silence or a full run late is wrong). Onsets inside a continuous run count only when the transcription's word confidence there is above 0.9. Below that, a flagged caption is read against the energy trace by hand before it is moved, and the delivery notes say which captions were judged that way.

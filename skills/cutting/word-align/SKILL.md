@@ -31,3 +31,7 @@ No skill in this hub cuts or captions from a rough transcript. This skill produc
 
 - On Windows, the `whisper` command line can crash printing its own help (UnicodeEncodeError under cp1252). Call the Python API instead, with `PYTHONIOENCODING=utf-8`.
 - WhisperX and stable-ts are preferred aligners, not requirements. If neither is installed, large-v3's own word timestamps plus the envelope refinement above are the fallback, and the delivery notes say which route was used.
+
+## Order of operations (learned twice)
+
+Envelope refinement is not a cleanup step at the end. Run `tools/envelope_refine.py` on the word timestamps **before** the plan's phrase times and caption chunks are written. Run 2 built captions from raw times that were wrong by up to 0.8s and paid a second render for it. Plan which transcripts the job actually needs before starting any transcription: a background job nobody reads is pure cost on a small machine.

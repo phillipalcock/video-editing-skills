@@ -46,3 +46,8 @@ Two modes exist, and the plan chooses one before any caption is timed:
 
 - A two-line chunk uses about 85 percent of the single-line type size, so the block does not grow over the picture.
 - Place the block clear of known graphic bands in the footage (footers, banners, hats, name tags). Where the layout has a fixed band, the plan names the caption position for that layout instead of discovering the clash at QA.
+
+## First chunk and proof layouts
+
+- **Chunk 1 starts at 0.0s.** Frame one carries the claim. A first caption starting at 0.12s leaves frame 0 with picture and no claim, which fails frame-grid QA.
+- **Proof layouts reserve a caption gap.** When two crops stack (for example a laptop shot over a term list), the layout includes a plain band between them that holds the caption, so the caption never sits on the first line of the thing being shown. Caption position per layout is written in the plan.
