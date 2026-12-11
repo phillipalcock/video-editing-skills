@@ -1,38 +1,86 @@
 # Video Editing Skills
 
-**Turn one long video into shorts people actually watch, by telling Claude a style name.**
+**You record a long video. Claude turns it into shorts. You just type what you want.**
 
-This is a free library of video editing skills and ready-made styles for AI agents like Claude Code. You do not need to know how to edit. You do not need to learn any software in this library. You talk, Claude edits.
+No editing software to learn. No timeline. No rendering settings. You open Claude, paste two messages, and approve a plan. That is the whole skill.
 
 Made by Phillip Alcock (PCA Media), a teacher who makes videos about AI.
 
-## Start here: your first clip in about 5 minutes
+## Do this, exactly
 
-You need three things: a computer, Claude Code (the Claude app for your computer works the same way for this), and one video you recorded. A tutorial, a talk, you explaining the news, anything long.
+**1. Open Claude Code.** (The Claude desktop app works too.) Open it in any folder on your computer. An empty folder is perfect.
 
-**Step 1. Open Claude** in an empty folder on your computer. Any folder. Make a new one called `my-videos` if you are not sure.
-
-**Step 2. Paste this exact message into Claude:**
+**2. Type this, word for word, and press enter:**
 
 ```
-Set up the Video Editing Skills hub for me. Clone https://github.com/phillipalcock/video-editing-skills into this folder, then read its README.md and manifest.json so you know every style and skill in it. When you are ready, ask me which video I want to edit and which style I want to use. Do not edit anything yet.
+Set up the Video Editing Skills hub. Clone https://github.com/phillipalcock/video-editing-skills into this folder, read the README and manifest.json, and tell me when you are ready. Do not edit anything yet.
 ```
 
-Claude will download the library and get ready. This is the only setup you ever do. When you come back tomorrow, the library is still there.
+Wait until Claude says it is ready. You only ever do this step once.
 
-**Step 3. Give Claude your video, and pick a style.** Drag your video file into the chat (or tell Claude where it is), then paste one of the quick start prompts below. The most popular one is Viral Shorts, so start there if you are unsure.
+**3. Give Claude your video.** Drag the video file into the chat. Or type where it is, like `the video is on my Desktop, it is called lesson.mp4`.
 
-**Step 4. Approve the plan.** Claude will always show you a plan first: the clips it found, the style it will apply, the skills it installed. Read it, say yes or ask for changes. Nothing is rendered before you approve. That is a rule of this library, not a favour.
+**4. Type the name of the style you want.** Pick one from the Top 10 below, and type a message like this one:
 
-**Step 5. Get your clips.** Claude delivers the finished clips with titles and descriptions, ready to post.
+```
+Use the Viral Shorts orchestra, agent demo style, on my video. Analyse the video first, then show me your plan before you edit anything.
+```
 
-That is the whole system: open Claude, paste one setup message, give it a video, pick a style, approve, post.
+**5. Say yes to the plan.** Claude shows you the clips it found and what it will do. Type `yes`, or type what you want changed. Nothing is made before you say yes.
 
-## The two habits that make the clips good
+**6. Post your clips.** Claude hands back finished clips with titles and descriptions written for you.
 
-**Always ask Claude to analyse your video first.** Never say "make me shorts" with nothing else. Say "analyse this video first: transcribe it, tell me the strongest moments and why, then propose clips." The prompts below all build this in. An agent that has studied your video makes clips about your best moments. An agent that has not guesses, and guessing looks generic.
+That is it. Setup once, then every video after that is steps 3 to 6.
 
-**Give it an exemplar when you can.** An exemplar is a clip you love, the kind of thing you want yours to feel like. Drop it in and say: "Use this clip as my exemplar. Match its pace, its captions, and how it shows proof on screen. Do not copy its words or its content." One exemplar teaches Claude more about your taste than ten paragraphs of description. This library was built with an exemplar: a short where a creator shows an AI building a 3D animation, with the result on screen in the first 2 seconds, the code and the render shown as proof, and real numbers throughout. That is the quality bar written into the Viral Shorts style.
+## The Top 10 orchestras
+
+The ten styles worth trying first. Each one says what it makes and the exact words to type.
+
+### 1. Viral Shorts: Agent Demo
+Your long video becomes punchy shorts: your screen demo on top, you talking below, big captions with the key word lit up, and proof shown on screen for every claim. The house style of this library.
+Type: `Use the Viral Shorts orchestra, agent demo style, on my video. Analyse it first and show me the clip list before cutting.`
+
+### 2. GTA Loading Screen
+You, your place, or your product as a painted game loading screen, sunset colours and all, then your video opens with a playful game HUD.
+Type: `Use the GTA Loading Screen style on my video. Build the loading screen opening, keep the HUD light, and show me the plan first.`
+
+### 3. GTA Cinematic
+Your footage cut like a game trailer: fast shots every 3 seconds, neon grade, and a slow-motion stop at the end.
+Type: `Use the GTA Cinematic style on my video. Map my footage to the trailer shot grammar and show me the map before cutting.`
+
+### 4. Old School Camcorder
+Your video as a real early-2000s home video: timestamp in the corner, wobbly handheld feel, autofocus hunting, nothing modern left in frame.
+Type: `Use the Old School Camcorder style on my video, locked to the year 2003. Do the era audit first and show me what fails it.`
+
+### 5. Wrong / Right Split
+The mistake and the fix in the same frame, red cross on one side, green tick on the other. The best teaching format ever made for short video.
+Type: `Use the Wrong Right Split style. Here is my topic: [YOUR TOPIC]. Script it as wrong and right pairs and show me the pairs before building.`
+
+### 6. Beat Sync
+Every cut lands on the music beat. Speed ramps into the drops, slow motion on the big line.
+Type: `Use the Beat Sync style on my video with this track: [TRACK NAME OR FILE]. Show me the beat map before you cut.`
+
+### 7. Infinite Zoom
+Your video dives into a frame inside the frame inside the frame, forever. Hypnotic, and perfect for reveals.
+Type: `Use the Infinite Zoom style on this clip: [CLIP]. Zoom into [THE THING TO REVEAL] and show me the plan first.`
+
+### 8. Explainer in Motion
+Your idea explained with diagrams that build themselves as you talk, numbers landing big on the exact word.
+Type: `Use the Explainer orchestra on this script: [PASTE SCRIPT]. Show me the storyboard before you build anything.`
+
+### 9. AI News Shorts
+Your long news video becomes one short per story, with the source shown on screen and the key number big. No claim without its proof.
+Type: `Use the AI News Shorts orchestra on my video. Split it into stories and show me the story list before cutting.`
+
+### 10. Chalkboard Classroom
+Your lesson drawn on a chalkboard as you teach it. The board fills up step by step, and the final frame is a handout your students can keep.
+Type: `Use the Chalkboard Classroom style for this lesson: [LESSON TOPIC OR SCRIPT]. Show me the final board plan before you build it.`
+
+## Two habits that make every clip better
+
+**Always make Claude analyse your video first.** Every prompt in this library starts with analysis: transcribe it, find the strongest moments, say why they are strong, then propose the plan. An agent that has studied your video cuts your best moments. One that has not, guesses.
+
+**Use an exemplar when you have one.** An exemplar is a clip you love. Drop it in and type: `Use this clip as my exemplar. Match its pace, its captions, and how it shows proof. Do not copy its words.` This library has a built-in exemplar standard (an AI building a 3D animation on screen, result visible in the first 2 seconds, proof for every claim), but your own exemplar always wins.
 
 ## Copy-ready prompts
 
