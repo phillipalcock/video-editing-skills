@@ -115,6 +115,38 @@
     "tella-title-cards": "skills/text-and-titles/tella-title-cards",
     "tella-anti-slop": "skills/publishing/tella-anti-slop"
    }
+  },
+  "era-packs": {
+   "file": "styles/variants/era-packs/SKILL.md",
+   "needs": [
+    "An image or video generator"
+   ],
+   "skills": {}
+  },
+  "format-factory": {
+   "file": "styles/variants/format-factory/SKILL.md",
+   "needs": [
+    "Your points as a plain list"
+   ],
+   "skills": {
+    "versus-card": "skills/publishing/versus-card",
+    "tella-title-cards": "skills/text-and-titles/tella-title-cards",
+    "tella-data-callouts": "skills/screen-and-graphics/tella-data-callouts",
+    "tella-plan-video": "skills/publishing/tella-plan-video"
+   }
+  },
+  "loop-and-sound": {
+   "file": "styles/variants/loop-and-sound/SKILL.md",
+   "needs": [
+    "The audio or track"
+   ],
+   "skills": {
+    "audiogram": "skills/clipping/audiogram",
+    "ascii-waveform": "skills/publishing/ascii-waveform",
+    "terrain-sound-visualizer": "skills/publishing/terrain-sound-visualizer",
+    "beat-map": "skills/cutting/beat-map",
+    "tella-transitions": "skills/motion-and-effects/tella-transitions"
+   }
   }
  },
  "skills": {
@@ -179,6 +211,13 @@
   "camcorder-hud": "skills/motion-and-effects/camcorder-hud",
   "kaleidoscope": "skills/motion-and-effects/kaleidoscope",
   "ascii-waveform": "skills/publishing/ascii-waveform",
-  "terrain-sound-visualizer": "skills/publishing/terrain-sound-visualizer"
+  "terrain-sound-visualizer": "skills/publishing/terrain-sound-visualizer",
+  "preset-stacks": "skills/motion-and-effects/preset-stacks",
+  "camera-move-library": "skills/motion-and-effects/camera-move-library",
+  "depth-cutout": "skills/screen-and-graphics/depth-cutout",
+  "beat-map": "skills/cutting/beat-map",
+  "caption-presets": "skills/text-and-titles/caption-presets",
+  "exemplar-to-style": "skills/publishing/exemplar-to-style",
+  "trend-watcher": "skills/publishing/trend-watcher"
  }
 }

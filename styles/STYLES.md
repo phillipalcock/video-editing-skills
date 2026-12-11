@@ -47,6 +47,19 @@
 32. **Screenshot Wall / Code Walkthrough** (skill-led: screenshot-wall, code-walkthrough) - many screens at once, or one screen walked through line by line.
 33. **Chalkboard Classroom** (new) - hand-drawn chalk look for lessons: the board fills as you teach, diagrams sketched in chalk, calm pace.
 
+## Built-in expansion skills (added December 2026)
+
+34. **Preset Stacks** (skill: preset-stacks) - chainable effects: one depth layer, one type style, one data layer, one finish, in a fixed order, with named stacks like Agent Demo, Teacher, Hype, Documentary.
+35. **Depth Cutout** (skill: depth-cutout) - text and icons behind the speaker: spotlight text, orbiting icons, shoutout rain.
+36. **Camera Move Library** (skill: camera-move-library) - eight named moves, each with its job and its never-when.
+37. **Beat Map** (skill: beat-map) - automatic beat, accent, and drop detection, so Beat Sync needs no manual tapping.
+38. **Caption Presets** (skill: caption-presets) - karaoke pop, kinetic bounce, kinetic zoom, pastel word, typewriter HUD, spotlight word, all locked to word timestamps.
+39. **Exemplar to Style** (skill: exemplar-to-style) - measure any clip you love and turn its construction into a new hub style.
+40. **Trend Watcher** (skill: trend-watcher) - scan what is rising, draft new styles with sources, promote only the ones approved.
+41. **Era Packs** (style: era-packs) - PS2, anime cel, Frutiger Aero, and claymation as locked generation prompt specs.
+42. **Format Factory** (style: format-factory) - tier lists, levels, rankings, paid vs free, before/after/diagram, out of 10.
+43. **Loop and Sound** (style: loop-and-sound-style) - seamless loops, reactive audiograms, trending sound templates.
+
 ## Sources for this catalogue
 
 Trending looks checked December 2026: the GTA VI poster and cinematic filters, Y2K digicam, 90s VHS, PS2 retro 3D, Frutiger Aero, claymation, anime cel and disposable film playbook at SwiftXEO (swiftxeo.com/docs/prompting/filters-and-aesthetics); the early-2000s camcorder vlog technique breakdown at top5apps.ai; GTA trailer shot grammar at dunduntoken.com; the 71 viral formats research at gimmethesauce.com (wrong/right at 78.3M views on its example); beat sync, speed ramping and transition trends at aaryaedits.com.
