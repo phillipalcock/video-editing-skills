@@ -28,3 +28,9 @@ All presets share one foundation: a transcript with word-level timestamps. No pr
 1. Transcribe with word timestamps. Correct the transcript against the audio for names and technical terms.
 2. Apply the named preset. If none is named, default to Spotlight Word.
 3. Check three chunks: the fastest speech, the quietest speech, and the chunk over the busiest background. Fix chunking and contrast there first; the rest follows.
+## Readability spec (applies to every preset, no exceptions)
+
+- **Max 42 characters per line**, two lines maximum per chunk, and chunks break on phrase boundaries, never mid-phrase.
+- **Max 20 characters per second** on screen. Fast speech gets more chunks, never faster captions.
+- **Minimum 0.8 seconds** per chunk. A chunk that cannot be read in its time is re-chunked.
+- Reading speed is a delivery requirement, checked by caption-qa before anything ships.
