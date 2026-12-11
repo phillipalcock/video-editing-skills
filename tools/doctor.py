@@ -76,6 +76,36 @@ def check_second_hub():
         if os.path.exists(os.path.join(cand, "manifest.json")) and os.path.isdir(os.path.join(cand, "orchestrator")):
             print(f"WARNING: a second hub copy was found at {cand}. Sessions started there read stale rules. Archive or delete one copy, and work from a single hub.")
 
+
+def check_manifest():
+    """Every file the manifest points at must exist (a pull mid-update once
+    caught the manifest listing a deleted effect)."""
+    import json, os
+    here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    mpath = os.path.join(here, "manifest.json")
+    if not os.path.exists(mpath):
+        print("manifest: NOT FOUND next to tools/"); return
+    m = json.load(open(mpath))
+    missing = []
+    def walk(node):
+        if isinstance(node, dict):
+            for k, v in node.items():
+                if k == "file" and isinstance(v, str):
+                    if not os.path.exists(os.path.join(here, v)): missing.append(v)
+                else: walk(v)
+        elif isinstance(node, list):
+            for v in node: walk(v)
+    walk(m.get("styles", {})); walk(m.get("top10", {}))
+    for name, path in m.get("skills", {}).items():
+        if not os.path.exists(os.path.join(here, path, "SKILL.md")):
+            missing.append(path + "/SKILL.md")
+    if missing:
+        print("manifest: BROKEN, missing files:", ", ".join(sorted(set(missing))))
+        print("pull the latest hub; if it persists, the repo is mid-update, wait and pull again.")
+    else:
+        print(f"manifest: version {m.get('version','?')}, all {len(m.get('skills',{}))} skills and {len(m.get('styles',{}))} styles present")
+
 if __name__ == "__main__":
     main()
     check_second_hub()
+    check_manifest()

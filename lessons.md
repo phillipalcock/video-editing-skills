@@ -2,6 +2,10 @@
 
 What real runs taught this hub. One entry per job, newest first. The rule that each lesson produced lives in the skill it names; this file is the memory of why.
 
+## Order of operations: manifest first, deletions last (2026-12-11)
+
+Removing the Top 10 deleted ten files one commit at a time and updated the manifest after. A pull in between caught the repo inconsistent: the manifest listed an effect whose file was already gone, and the user's agent quite correctly reported the hub as broken. Rule: when removing anything, update the manifest and README first and delete files last, so no pull ever sees a pointer to a missing file. doctor.py now verifies manifest integrity on every setup, so an inconsistent pull is caught and named instead of discovered mid-job.
+
 ## The Top 10 are deleted (2026-12-11)
 
 Phil's verdict on the named effects: they kind of suck. He is right about the deeper problem: a menu of shapes chosen before the footage is analysed puts the decision in the wrong place, and nine of the ten were never even run. The hub now has one default workflow, plan-and-edit: analyse first, research official documentation for what the job depends on, source overlays and assets online with licences logged, pick the skills the edit needs, plan, build, check. The standards did not move; only the menu went.
