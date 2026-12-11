@@ -2,6 +2,15 @@
 
 What real runs taught this hub. One entry per job, newest first. The rule that each lesson produced lives in the skill it names; this file is the memory of why.
 
+## Short 01 judged against its sample (2026-12-11)
+
+The Short was tidy and still not close. Side-by-side frame grids showed why: the sample changed layout every 1 to 2 seconds across six layout types and ended on the artifact itself; the clone held one layout for 21 seconds, with a small face, a small unreadable proof card, and a plain text end card. The mechanics were cloned; the persuasion was not.
+
+- exemplar-clone now requires a goodness inventory: hook anatomy, layout rhythm map, proof chain, colour semantics, spectacle moments, ending device, and an event budget the plan must match.
+- A new skill, clone-qa, scores every clone against a 10-point rubric from side-by-side grids and forces one fix-and-re-render pass on the two weakest points.
+- reframe-vertical now bans dead space, and the Showcase Effect has a face-forward fallback for low-resolution sources.
+- Generated spectacle (the sample's 3D animation) is a layer the user supplies. The hub clones the editing around it and marks the slots in the plan.
+
 ## Short 01, the first full run (2026-12-11)
 
 A 21-second Short cloned from a viral sample, cut from a teacher's own tutorial, on a Windows laptop with a 4 GB GPU. What it taught:

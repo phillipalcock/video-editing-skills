@@ -61,3 +61,19 @@ Phase 1 writes its findings to `style-sheet.md` in the project, and every compon
 - **Inferred, never measured**: music genre and sound effect types. An agent cannot listen. Spectral and tempo analysis (librosa, or ffmpeg filters) plus anything readable on screen (a visible "lo-fi beat at 120 BPM" line is evidence) may support an inference, and the style sheet labels it inferred. Synthesised replacements built from an inference are labelled as interpretation in the delivery notes.
 
 If the user has the sample's editable project file, ask for it: it settles easing, SFX, and music exactly, and no measurement competes with it.
+
+## The goodness inventory (Phase 1 is incomplete without it)
+
+Mechanics are not what make a sample good. Before planning, the style sheet must also capture the sample's persuasion structure:
+
+- **Hook anatomy**: the exact device in the first 2 seconds. The benchmark pattern is claim plus denials ("I made this, without X, and no, it is not Y"), with the finished result already on screen. Name the device the sample actually uses.
+- **Layout rhythm map**: every layout the sample uses (split, full-screen card, full-screen face, full-screen result), when each appears, and the longest any single layout is held. This map is a build target, not trivia: the clone's plan must hit a similar rhythm.
+- **Proof chain**: the ordered list of evidence types shown (prompt, code, interface, progress, numbers, finished artifact). A clone plans its own chain from the raw footage's available evidence, in the same spirit, and marks any slot that needs a generated layer (3D, AI video) as the user's to supply.
+- **Colour semantics**: what each caption highlight colour means in the sample (for example red for denials, teal for technical nouns, green for payoffs). The clone keeps the semantics, not just the colours.
+- **Spectacle moments**: the sample's set pieces (a filling frame grid, a big number, the artifact playing full screen). The plan names the clone's equivalent moments from its own content, or states honestly that the footage holds none.
+- **Ending device**: how the sample ends (the benchmark ends on the artifact itself, then the offer). The clone ends on its own strongest visual the same way.
+- **Event budget**: count visual events per 5 seconds in the sample's first 15 seconds. The clone's plan targets the same density, within about 20 percent. A plan that is visibly emptier than the sample is revised before building, not after.
+
+## Phase 3 ends with clone-qa
+
+After the last Short is rendered, run the clone-qa skill: side-by-side contact sheets, the 10-point rubric, the two weakest points fixed and re-rendered. The scores go in the delivery. Skipping clone-qa on a clone job is not an option the plan can choose.

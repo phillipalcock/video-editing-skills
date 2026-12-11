@@ -10,6 +10,7 @@ Made by Phillip Alcock (PCA Media), a teacher who makes videos about AI.
 
 - [Start here: setup (2 minutes, once)](#start-here-setup-2-minutes-once)
 - [Then pick your way in](#then-pick-your-way-in)
+- [What good actually looks like](#what-good-actually-looks-like)
 - [Way 1: Copy a viral video you love](#way-1-copy-a-viral-video-you-love)
 - [Way 2: The Top 10 effects](#way-2-the-top-10-effects)
 - [Way 3: Just ask in plain words](#way-3-just-ask-in-plain-words)
@@ -45,6 +46,21 @@ There are three ways to use the hub. Pick the one that sounds like you:
 
 Whichever way you pick, the same promise holds: **Claude analyses your video first, shows you a plan, and edits nothing until you say yes.**
 
+## What good actually looks like
+
+This hub was built against one benchmark video, and its first clone taught us the difference between tidy and good. A tidy edit has zooms, captions, and icons. A good one has these, all measurable, all now built into the hub's rules:
+
+- **The first 2 seconds carry a claim and the result.** Not a question, not a warm-up. The finished thing is on screen while the claim is spoken.
+- **The layout never sits still.** The benchmark changes layout every 1 to 2 seconds: split screen, full-screen proof, full-screen face for the big lines, the result playing full screen. One layout held for a whole video is the most common way clones fall short.
+- **Every claim gets proof within 2 seconds**, in a chain: the prompt, the working, the numbers, the finished thing. Proof is full screen when it is being examined, not a small card in a corner.
+- **The face is big when the face is the point**, and no part of the frame is left as empty blur. Dead space reads as unfinished.
+- **Colours mean things.** In the benchmark, red is for denials, teal for the technical nouns, green for the payoff. The hub keeps the meanings, not just the colours.
+- **It ends on the strongest visual**, the finished thing itself, with the call to action as a caption. Not a plain text card.
+
+Every clone job now ends with a comparison: your video's frame grid next to the sample's, scored against these points, with the two weakest fixed before delivery. You see the score. So do we.
+
+One honest boundary: the hub clones **editing**. If a sample's spectacle is generated media (a 3D animation, an AI video), the plan marks those slots for you to supply, with the exact moments and durations, and the edit is built around them. The editing will be ready for your layer the moment you drop it in.
+
 ## Way 1: Copy a viral video you love
 
 Put two files in one folder: your raw footage, and a viral video whose editing you want to copy. Open Claude in that folder and paste this:
@@ -56,7 +72,7 @@ First, deeply analyse viral-video1.mp4 and break its editing style down to every
 
 Next, analyse tutorial.mp4, the transcript and the visuals, and plan the 10 most viral Shorts we can pull from it. For each Short give me: the exact start and end timestamps, the viral angle, the opening hook, and the full editing plan in the style you extracted. If the footage honestly holds fewer than 10, say so and plan those. Show me the plan and wait for my yes.
 
-Then edit the Shorts in that exact style. Put heavy emphasis on the first 3 to 5 seconds of every Short: ultra-high motion, high impact, that is the scroll-stopper. Match the motion graphics and the S-curve smoothness of the original, and choose the best sound effects and music for each edit. You have my permission to use the internet to source any sound effects, music, or assets you need, as long as they are licensed for use, and keep a list of what you used.
+Then edit the Shorts in that exact style. Put heavy emphasis on the first 3 to 5 seconds of every Short: ultra-high motion, high impact, that is the scroll-stopper. Match the sample's layout rhythm as well as its graphics: how often the layout changes, when it goes full screen, how big the speaker is, and how it ends. Never hold one layout for a whole Short. Give every claim its proof on screen within 2 seconds, full screen where the sample does, and end each Short on its strongest visual. Match the motion graphics and the S-curve smoothness of the original, and choose the best sound effects and music for each edit. When you finish, compare my Shorts against the sample with side-by-side frame grids, score them against the hub's quality rubric, and fix the two weakest points before you deliver. You have my permission to use the internet to source any sound effects, music, or assets you need, as long as they are licensed for use, and keep a list of what you used.
 ```
 
 What happens next: you get a style sheet, then a plan of up to 10 Shorts with timestamps and hooks. Approve it (or change it), and Claude edits. The style is copied. The words and content are never copied; they are yours.

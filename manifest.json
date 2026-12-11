@@ -234,7 +234,8 @@
   "loudness-standard": "skills/publishing/loudness-standard",
   "export-presets": "skills/publishing/export-presets",
   "frame-grid-qa": "skills/publishing/frame-grid-qa",
-  "project-skeleton": "skills/publishing/project-skeleton"
+  "project-skeleton": "skills/publishing/project-skeleton",
+  "clone-qa": "skills/publishing/clone-qa"
  },
  "top10": {
   "proof-pop": {
