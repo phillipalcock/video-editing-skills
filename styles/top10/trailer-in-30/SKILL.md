@@ -9,6 +9,8 @@ A Top 10 orchestration in the Video Editing Skills hub. Small input, finished sh
 
 ## Skills this orchestration installs
 
+- `skills/publishing/exemplar-clone` (exemplar-clone) - optional: clone the feel of a viral video sample into this effect
+
 - `skills/motion-and-effects/tella-camera-moves` (tella-camera-moves)
 - `skills/motion-and-effects/camera-move-library` (camera-move-library)
 - `skills/motion-and-effects/tella-transitions` (tella-transitions)
@@ -21,6 +23,10 @@ THE BUILD
 1. Analyse the clip: map your footage onto the trailer slots (wide opener, low movement, close detail, peak, slow stop). Missing slots are flagged, not faked.
 2. Cut to the grammar, grade to the palette, stat callouts only where they thrill (speed, place, name).
 3. Check: the rhythm never breaks. No shot outstays 3 seconds except the final stop.
+
+## With a viral video sample
+
+This orchestration has an exemplar skill. If the user also drops in a viral video they love (for example `viral-video1.mp4`) and says "make it feel like this one," run `skills/publishing/exemplar-clone` first: extract that video's pacing, motion graphics, keyframe easing, caption system, and sound, then build this effect using those measured settings instead of the defaults. The effect stays The Trailer Cut; the feel comes from their sample.
 
 ## The prompt
 

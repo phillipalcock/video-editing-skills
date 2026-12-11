@@ -9,6 +9,8 @@ A Top 10 orchestration in the Video Editing Skills hub. Small input, finished sh
 
 ## Skills this orchestration installs
 
+- `skills/publishing/exemplar-clone` (exemplar-clone) - optional: clone the feel of a viral video sample into this effect
+
 - `skills/motion-and-effects/camcorder-hud` (camcorder-hud)
 - `skills/motion-and-effects/retro-footage-looks` (retro-footage-looks)
 - `skills/motion-and-effects/camera-move-library` (camera-move-library)
@@ -21,6 +23,10 @@ THE BUILD
 2. Apply the camcorder HUD and the DV grade: softness, bleed, exposure pumping, handheld drift.
 3. Captions, if any, in a period typeface. Modern captions kill it instantly.
 4. Check: freeze any frame. One modern object and it fails.
+
+## With a viral video sample
+
+This orchestration has an exemplar skill. If the user also drops in a viral video they love (for example `viral-video1.mp4`) and says "make it feel like this one," run `skills/publishing/exemplar-clone` first: extract that video's pacing, motion graphics, keyframe easing, caption system, and sound, then build this effect using those measured settings instead of the defaults. The effect stays Time Machine '03; the feel comes from their sample.
 
 ## The prompt
 

@@ -9,6 +9,8 @@ A Top 10 orchestration in the Video Editing Skills hub. Small input, finished sh
 
 ## Skills this orchestration installs
 
+- `skills/publishing/exemplar-clone` (exemplar-clone) - optional: clone the feel of a viral video sample into this effect
+
 - `skills/publishing/versus-card` (versus-card)
 - `skills/text-and-titles/tella-kinetic-type` (tella-kinetic-type)
 - `skills/text-and-titles/caption-presets` (caption-presets)
@@ -22,6 +24,10 @@ THE BUILD
 2. Hook: both sides up in the first 2 seconds, marks showing.
 3. Build the split, the centre words, the full-frame finish.
 4. Check: mute it. If it still teaches, it works.
+
+## With a viral video sample
+
+This orchestration has an exemplar skill. If the user also drops in a viral video they love (for example `viral-video1.mp4`) and says "make it feel like this one," run `skills/publishing/exemplar-clone` first: extract that video's pacing, motion graphics, keyframe easing, caption system, and sound, then build this effect using those measured settings instead of the defaults. The effect stays The Showdown; the feel comes from their sample.
 
 ## The prompt
 

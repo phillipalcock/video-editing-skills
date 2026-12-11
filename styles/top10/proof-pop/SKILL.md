@@ -9,6 +9,8 @@ A Top 10 orchestration in the Video Editing Skills hub. Small input, finished sh
 
 ## Skills this orchestration installs
 
+- `skills/publishing/exemplar-clone` (exemplar-clone) - optional: clone the feel of a viral video sample into this effect
+
 - `skills/clipping/clip-long-form` (clip-long-form)
 - `skills/screen-and-graphics/tella-screen-callouts` (tella-screen-callouts)
 - `skills/text-and-titles/caption-presets` (caption-presets)
@@ -24,6 +26,10 @@ THE BUILD
 2. Plan the zooms: one zoom per claim, landing on the key word.
 3. Build: split, join captions, zooms, a subtle push-in on you when the energy rises.
 4. Check: sound off, the showcase alone tells the story. Sound on, every zoom lands on its word.
+
+## With a viral video sample
+
+This orchestration has an exemplar skill. If the user also drops in a viral video they love (for example `viral-video1.mp4`) and says "make it feel like this one," run `skills/publishing/exemplar-clone` first: extract that video's pacing, motion graphics, keyframe easing, caption system, and sound, then build this effect using those measured settings instead of the defaults. The effect stays The Showcase Effect; the feel comes from their sample.
 
 ## The prompt
 
