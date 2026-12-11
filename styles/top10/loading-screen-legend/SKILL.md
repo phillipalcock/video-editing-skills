@@ -9,6 +9,8 @@ A Top 10 orchestration in the Video Editing Skills hub. Small input, finished sh
 
 ## Skills this orchestration installs
 
+- `skills/publishing/exemplar-clone` (exemplar-clone) - optional: clone the feel of a viral video sample into this effect
+
 - `skills/text-and-titles/tella-title-cards` (tella-title-cards)
 - `skills/screen-and-graphics/tella-screen-callouts` (tella-screen-callouts)
 - `skills/text-and-titles/caption-presets` (caption-presets)
@@ -22,6 +24,10 @@ THE BUILD
 2. Generate the painted poster from the hero frame. Original art in the style, never game logos, fonts, or music.
 3. Build the drop: poster, loading bar, rip into the clip, corner HUD, one card only.
 4. Check: the gag frames the content, it never covers your face, captions, or the point.
+
+## With a viral video sample
+
+This orchestration has an exemplar skill. If the user also drops in a viral video they love (for example `viral-video1.mp4`) and says "make it feel like this one," run `skills/publishing/exemplar-clone` first: extract that video's pacing, motion graphics, keyframe easing, caption system, and sound, then build this effect using those measured settings instead of the defaults. The effect stays The GTA Drop; the feel comes from their sample.
 
 ## The prompt
 

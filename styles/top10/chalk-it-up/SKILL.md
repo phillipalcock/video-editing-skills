@@ -9,6 +9,8 @@ A Top 10 orchestration in the Video Editing Skills hub. Small input, finished sh
 
 ## Skills this orchestration installs
 
+- `skills/publishing/exemplar-clone` (exemplar-clone) - optional: clone the feel of a viral video sample into this effect
+
 - `skills/text-and-titles/minimal-statements` (minimal-statements)
 - `skills/text-and-titles/tella-title-cards` (tella-title-cards)
 - `skills/screen-and-graphics/tella-explainer-graphics` (tella-explainer-graphics)
@@ -22,6 +24,10 @@ THE BUILD
 2. Sketch-in timed to your words. Emphasis marks land as emphasis, never as decoration.
 3. Deliver the final board frame as a handout image with the video.
 4. Check: a student could copy the whole point from the frozen final frame.
+
+## With a viral video sample
+
+This orchestration has an exemplar skill. If the user also drops in a viral video they love (for example `viral-video1.mp4`) and says "make it feel like this one," run `skills/publishing/exemplar-clone` first: extract that video's pacing, motion graphics, keyframe easing, caption system, and sound, then build this effect using those measured settings instead of the defaults. The effect stays Chalk It Up; the feel comes from their sample.
 
 ## The prompt
 

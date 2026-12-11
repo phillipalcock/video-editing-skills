@@ -150,75 +150,76 @@
   }
  },
  "skills": {
-  "clip-long-form": "skills/clipping/clip-long-form",
-  "tutorial-to-shorts": "skills/clipping/tutorial-to-shorts",
-  "tella-short": "skills/clipping/tella-short",
-  "hype-reel": "skills/clipping/hype-reel",
   "audiogram": "skills/clipping/audiogram",
+  "clip-long-form": "skills/clipping/clip-long-form",
+  "hype-reel": "skills/clipping/hype-reel",
+  "tella-short": "skills/clipping/tella-short",
+  "tutorial-to-shorts": "skills/clipping/tutorial-to-shorts",
+  "beat-map": "skills/cutting/beat-map",
   "tella": "skills/cutting/tella",
-  "tella-auto-cut": "skills/cutting/tella-auto-cut",
-  "tella-remove-mistakes": "skills/cutting/tella-remove-mistakes",
-  "tella-auto-layouts": "skills/cutting/tella-auto-layouts",
   "tella-audio-sync": "skills/cutting/tella-audio-sync",
-  "tella-kinetic-type": "skills/text-and-titles/tella-kinetic-type",
-  "tella-title-cards": "skills/text-and-titles/tella-title-cards",
-  "full-frame-titles": "skills/text-and-titles/full-frame-titles",
+  "tella-auto-cut": "skills/cutting/tella-auto-cut",
+  "tella-auto-layouts": "skills/cutting/tella-auto-layouts",
+  "tella-remove-mistakes": "skills/cutting/tella-remove-mistakes",
+  "caption-presets": "skills/text-and-titles/caption-presets",
   "dramatic-quote": "skills/text-and-titles/dramatic-quote",
+  "full-frame-titles": "skills/text-and-titles/full-frame-titles",
   "manifesto-type-sequence": "skills/text-and-titles/manifesto-type-sequence",
   "minimal-statements": "skills/text-and-titles/minimal-statements",
+  "projector-quote": "skills/text-and-titles/projector-quote",
+  "tella-kinetic-type": "skills/text-and-titles/tella-kinetic-type",
+  "tella-title-cards": "skills/text-and-titles/tella-title-cards",
   "text-bubble-stack": "skills/text-and-titles/text-bubble-stack",
   "word-tunnel": "skills/text-and-titles/word-tunnel",
-  "projector-quote": "skills/text-and-titles/projector-quote",
-  "tella-screen-callouts": "skills/screen-and-graphics/tella-screen-callouts",
-  "tella-explainer-graphics": "skills/screen-and-graphics/tella-explainer-graphics",
-  "tella-data-callouts": "skills/screen-and-graphics/tella-data-callouts",
-  "tella-ui-redraw": "skills/screen-and-graphics/tella-ui-redraw",
-  "tella-ui-parallax": "skills/screen-and-graphics/tella-ui-parallax",
-  "tella-ui-interactions": "skills/screen-and-graphics/tella-ui-interactions",
-  "tech-ey-explainer-diagrams": "skills/screen-and-graphics/tech-ey-explainer-diagrams",
-  "exploded-teardown": "skills/screen-and-graphics/exploded-teardown",
   "code-walkthrough": "skills/screen-and-graphics/code-walkthrough",
-  "screenshot-wall": "skills/screen-and-graphics/screenshot-wall",
-  "route-map": "skills/screen-and-graphics/route-map",
   "country-highlight": "skills/screen-and-graphics/country-highlight",
-  "tella-camera-moves": "skills/motion-and-effects/tella-camera-moves",
-  "tella-transitions": "skills/motion-and-effects/tella-transitions",
-  "tella-motion-design": "skills/motion-and-effects/tella-motion-design",
-  "glitch-transitions": "skills/motion-and-effects/glitch-transitions",
-  "hard-hit-transition": "skills/motion-and-effects/hard-hit-transition",
-  "light-leak-transitions": "skills/motion-and-effects/light-leak-transitions",
-  "flower-transitions": "skills/motion-and-effects/flower-transitions",
-  "retro-footage-looks": "skills/motion-and-effects/retro-footage-looks",
-  "grainy-gradient-scenes": "skills/motion-and-effects/grainy-gradient-scenes",
-  "footage-bloom": "skills/motion-and-effects/footage-bloom",
+  "depth-cutout": "skills/screen-and-graphics/depth-cutout",
+  "exploded-teardown": "skills/screen-and-graphics/exploded-teardown",
+  "route-map": "skills/screen-and-graphics/route-map",
+  "screenshot-wall": "skills/screen-and-graphics/screenshot-wall",
+  "tech-ey-explainer-diagrams": "skills/screen-and-graphics/tech-ey-explainer-diagrams",
+  "tella-data-callouts": "skills/screen-and-graphics/tella-data-callouts",
+  "tella-explainer-graphics": "skills/screen-and-graphics/tella-explainer-graphics",
+  "tella-screen-callouts": "skills/screen-and-graphics/tella-screen-callouts",
+  "tella-ui-interactions": "skills/screen-and-graphics/tella-ui-interactions",
+  "tella-ui-parallax": "skills/screen-and-graphics/tella-ui-parallax",
+  "tella-ui-redraw": "skills/screen-and-graphics/tella-ui-redraw",
+  "camcorder-hud": "skills/motion-and-effects/camcorder-hud",
+  "camera-move-library": "skills/motion-and-effects/camera-move-library",
   "droste-zoom": "skills/motion-and-effects/droste-zoom",
-  "zoom-blur": "skills/motion-and-effects/zoom-blur",
+  "flower-transitions": "skills/motion-and-effects/flower-transitions",
+  "footage-bloom": "skills/motion-and-effects/footage-bloom",
+  "glitch-transitions": "skills/motion-and-effects/glitch-transitions",
+  "grainy-gradient-scenes": "skills/motion-and-effects/grainy-gradient-scenes",
+  "hard-hit-transition": "skills/motion-and-effects/hard-hit-transition",
+  "kaleidoscope": "skills/motion-and-effects/kaleidoscope",
+  "light-leak-transitions": "skills/motion-and-effects/light-leak-transitions",
+  "logo-mask-reveal": "skills/motion-and-effects/logo-mask-reveal",
+  "photo-swarm": "skills/motion-and-effects/photo-swarm",
+  "preset-stacks": "skills/motion-and-effects/preset-stacks",
+  "retro-footage-looks": "skills/motion-and-effects/retro-footage-looks",
   "shader-backgrounds": "skills/motion-and-effects/shader-backgrounds",
   "stop-motion-intro": "skills/motion-and-effects/stop-motion-intro",
-  "photo-swarm": "skills/motion-and-effects/photo-swarm",
-  "logo-mask-reveal": "skills/motion-and-effects/logo-mask-reveal",
-  "every-format-delivery": "skills/publishing/every-format-delivery",
-  "subscribe-end-screen": "skills/publishing/subscribe-end-screen",
-  "interview-title-and-name-tag": "skills/publishing/interview-title-and-name-tag",
-  "versus-card": "skills/publishing/versus-card",
+  "tella-camera-moves": "skills/motion-and-effects/tella-camera-moves",
+  "tella-motion-design": "skills/motion-and-effects/tella-motion-design",
+  "tella-transitions": "skills/motion-and-effects/tella-transitions",
+  "zoom-blur": "skills/motion-and-effects/zoom-blur",
+  "ascii-waveform": "skills/publishing/ascii-waveform",
   "blog-to-explainer": "skills/publishing/blog-to-explainer",
   "cinematic-website-fly-through": "skills/publishing/cinematic-website-fly-through",
-  "tella-carousels": "skills/publishing/tella-carousels",
-  "tella-launch-video": "skills/publishing/tella-launch-video",
-  "tella-changelog-video": "skills/publishing/tella-changelog-video",
-  "tella-plan-video": "skills/publishing/tella-plan-video",
-  "tella-anti-slop": "skills/publishing/tella-anti-slop",
-  "camcorder-hud": "skills/motion-and-effects/camcorder-hud",
-  "kaleidoscope": "skills/motion-and-effects/kaleidoscope",
-  "ascii-waveform": "skills/publishing/ascii-waveform",
-  "terrain-sound-visualizer": "skills/publishing/terrain-sound-visualizer",
-  "preset-stacks": "skills/motion-and-effects/preset-stacks",
-  "camera-move-library": "skills/motion-and-effects/camera-move-library",
-  "depth-cutout": "skills/screen-and-graphics/depth-cutout",
-  "beat-map": "skills/cutting/beat-map",
-  "caption-presets": "skills/text-and-titles/caption-presets",
+  "every-format-delivery": "skills/publishing/every-format-delivery",
   "exemplar-to-style": "skills/publishing/exemplar-to-style",
-  "trend-watcher": "skills/publishing/trend-watcher"
+  "interview-title-and-name-tag": "skills/publishing/interview-title-and-name-tag",
+  "subscribe-end-screen": "skills/publishing/subscribe-end-screen",
+  "tella-anti-slop": "skills/publishing/tella-anti-slop",
+  "tella-carousels": "skills/publishing/tella-carousels",
+  "tella-changelog-video": "skills/publishing/tella-changelog-video",
+  "tella-launch-video": "skills/publishing/tella-launch-video",
+  "tella-plan-video": "skills/publishing/tella-plan-video",
+  "terrain-sound-visualizer": "skills/publishing/terrain-sound-visualizer",
+  "trend-watcher": "skills/publishing/trend-watcher",
+  "versus-card": "skills/publishing/versus-card",
+  "exemplar-clone": "skills/publishing/exemplar-clone"
  },
  "top10": {
   "proof-pop": {
@@ -230,7 +231,8 @@
     "caption-presets": "skills/text-and-titles/caption-presets",
     "tella-data-callouts": "skills/screen-and-graphics/tella-data-callouts",
     "preset-stacks": "skills/motion-and-effects/preset-stacks",
-    "tella-anti-slop": "skills/publishing/tella-anti-slop"
+    "tella-anti-slop": "skills/publishing/tella-anti-slop",
+    "exemplar-clone": "skills/publishing/exemplar-clone"
    }
   },
   "loading-screen-legend": {
@@ -240,7 +242,8 @@
     "tella-title-cards": "skills/text-and-titles/tella-title-cards",
     "tella-screen-callouts": "skills/screen-and-graphics/tella-screen-callouts",
     "caption-presets": "skills/text-and-titles/caption-presets",
-    "tella-anti-slop": "skills/publishing/tella-anti-slop"
+    "tella-anti-slop": "skills/publishing/tella-anti-slop",
+    "exemplar-clone": "skills/publishing/exemplar-clone"
    }
   },
   "trailer-in-30": {
@@ -250,7 +253,8 @@
     "tella-camera-moves": "skills/motion-and-effects/tella-camera-moves",
     "camera-move-library": "skills/motion-and-effects/camera-move-library",
     "tella-transitions": "skills/motion-and-effects/tella-transitions",
-    "tella-data-callouts": "skills/screen-and-graphics/tella-data-callouts"
+    "tella-data-callouts": "skills/screen-and-graphics/tella-data-callouts",
+    "exemplar-clone": "skills/publishing/exemplar-clone"
    }
   },
   "time-machine-03": {
@@ -259,7 +263,8 @@
    "skills": {
     "camcorder-hud": "skills/motion-and-effects/camcorder-hud",
     "retro-footage-looks": "skills/motion-and-effects/retro-footage-looks",
-    "camera-move-library": "skills/motion-and-effects/camera-move-library"
+    "camera-move-library": "skills/motion-and-effects/camera-move-library",
+    "exemplar-clone": "skills/publishing/exemplar-clone"
    }
   },
   "the-showdown": {
@@ -269,7 +274,8 @@
     "versus-card": "skills/publishing/versus-card",
     "tella-kinetic-type": "skills/text-and-titles/tella-kinetic-type",
     "caption-presets": "skills/text-and-titles/caption-presets",
-    "tella-auto-layouts": "skills/cutting/tella-auto-layouts"
+    "tella-auto-layouts": "skills/cutting/tella-auto-layouts",
+    "exemplar-clone": "skills/publishing/exemplar-clone"
    }
   },
   "drop-the-beat": {
@@ -278,7 +284,8 @@
    "skills": {
     "beat-map": "skills/cutting/beat-map",
     "tella-transitions": "skills/motion-and-effects/tella-transitions",
-    "camera-move-library": "skills/motion-and-effects/camera-move-library"
+    "camera-move-library": "skills/motion-and-effects/camera-move-library",
+    "exemplar-clone": "skills/publishing/exemplar-clone"
    }
   },
   "the-infinite-dive": {
@@ -288,7 +295,8 @@
     "droste-zoom": "skills/motion-and-effects/droste-zoom",
     "zoom-blur": "skills/motion-and-effects/zoom-blur",
     "tella-camera-moves": "skills/motion-and-effects/tella-camera-moves",
-    "camera-move-library": "skills/motion-and-effects/camera-move-library"
+    "camera-move-library": "skills/motion-and-effects/camera-move-library",
+    "exemplar-clone": "skills/publishing/exemplar-clone"
    }
   },
   "the-living-diagram": {
@@ -298,7 +306,8 @@
     "tella-explainer-graphics": "skills/screen-and-graphics/tella-explainer-graphics",
     "tella-data-callouts": "skills/screen-and-graphics/tella-data-callouts",
     "tella-motion-design": "skills/motion-and-effects/tella-motion-design",
-    "caption-presets": "skills/text-and-titles/caption-presets"
+    "caption-presets": "skills/text-and-titles/caption-presets",
+    "exemplar-clone": "skills/publishing/exemplar-clone"
    }
   },
   "headline-machine": {
@@ -309,7 +318,8 @@
     "clip-long-form": "skills/clipping/clip-long-form",
     "tella-screen-callouts": "skills/screen-and-graphics/tella-screen-callouts",
     "tella-data-callouts": "skills/screen-and-graphics/tella-data-callouts",
-    "tella-title-cards": "skills/text-and-titles/tella-title-cards"
+    "tella-title-cards": "skills/text-and-titles/tella-title-cards",
+    "exemplar-clone": "skills/publishing/exemplar-clone"
    }
   },
   "chalk-it-up": {
@@ -319,7 +329,8 @@
     "minimal-statements": "skills/text-and-titles/minimal-statements",
     "tella-title-cards": "skills/text-and-titles/tella-title-cards",
     "tella-explainer-graphics": "skills/screen-and-graphics/tella-explainer-graphics",
-    "caption-presets": "skills/text-and-titles/caption-presets"
+    "caption-presets": "skills/text-and-titles/caption-presets",
+    "exemplar-clone": "skills/publishing/exemplar-clone"
    }
   }
  }

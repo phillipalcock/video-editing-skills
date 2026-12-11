@@ -9,6 +9,8 @@ A Top 10 orchestration in the Video Editing Skills hub. Small input, finished sh
 
 ## Skills this orchestration installs
 
+- `skills/publishing/exemplar-clone` (exemplar-clone) - optional: clone the feel of a viral video sample into this effect
+
 - `skills/clipping/tella-short` (tella-short)
 - `skills/clipping/clip-long-form` (clip-long-form)
 - `skills/screen-and-graphics/tella-screen-callouts` (tella-screen-callouts)
@@ -23,6 +25,10 @@ THE BUILD
 2. The claim is the hook, first 3 seconds. Source on screen while discussed, never after.
 3. Number callout on the spoken word, title card in the series design.
 4. Check: the claim is no stronger than the source, and the date is the story's date.
+
+## With a viral video sample
+
+This orchestration has an exemplar skill. If the user also drops in a viral video they love (for example `viral-video1.mp4`) and says "make it feel like this one," run `skills/publishing/exemplar-clone` first: extract that video's pacing, motion graphics, keyframe easing, caption system, and sound, then build this effect using those measured settings instead of the defaults. The effect stays Headline Pop; the feel comes from their sample.
 
 ## The prompt
 

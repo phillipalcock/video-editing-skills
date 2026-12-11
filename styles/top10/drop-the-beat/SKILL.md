@@ -9,6 +9,8 @@ A Top 10 orchestration in the Video Editing Skills hub. Small input, finished sh
 
 ## Skills this orchestration installs
 
+- `skills/publishing/exemplar-clone` (exemplar-clone) - optional: clone the feel of a viral video sample into this effect
+
 - `skills/cutting/beat-map` (beat-map)
 - `skills/motion-and-effects/tella-transitions` (tella-transitions)
 - `skills/motion-and-effects/camera-move-library` (camera-move-library)
@@ -21,6 +23,10 @@ THE BUILD
 2. Assign the footage's best moments to accents, scene changes to drops.
 3. Ramp inside the shots, cut on the marks.
 4. Check eyes closed (every cut feels inevitable), then sound off (the rhythm is still visible).
+
+## With a viral video sample
+
+This orchestration has an exemplar skill. If the user also drops in a viral video they love (for example `viral-video1.mp4`) and says "make it feel like this one," run `skills/publishing/exemplar-clone` first: extract that video's pacing, motion graphics, keyframe easing, caption system, and sound, then build this effect using those measured settings instead of the defaults. The effect stays Drop the Beat; the feel comes from their sample.
 
 ## The prompt
 

@@ -32,6 +32,22 @@ Use the Viral Shorts orchestra, agent demo style, on my video. Analyse the video
 
 That is it. Setup once, then every video after that is steps 3 to 6.
 
+## The prompt people actually use
+
+Most people do not start with a style name. They start with two files: their raw footage, and a viral video they wish theirs felt like. Put both in one folder, open Claude in that folder, and paste this:
+
+```
+We're going to be working inside this folder. I have my raw footage (tutorial.mp4) and a viral video whose editing style I want to copy (viral-video1.mp4).
+
+First, deeply analyse viral-video1.mp4 and break its editing style down to every exact component: the pacing and cut rhythm, the types of motion graphics, the exact keyframe animations, how smooth they are, the S-curve easing on the keyframes, the sound effects, and the music style. Show me that style sheet.
+
+Next, analyse tutorial.mp4, the transcript and the visuals, and plan the 10 most viral Shorts we can pull from it. For each Short give me: the exact start and end timestamps, the viral angle, the opening hook, and the full editing plan in the style you extracted. If the footage honestly holds fewer than 10, say so and plan those. Show me the plan and wait for my yes.
+
+Then edit the Shorts in that exact style. Put heavy emphasis on the first 3 to 5 seconds of every Short: ultra-high motion, high impact, that is the scroll-stopper. Match the motion graphics and the S-curve smoothness of the original, and choose the best sound effects and music for each edit. You have my permission to use the internet to source any sound effects, music, or assets you need, as long as they are licensed for use, and keep a list of what you used.
+```
+
+That one prompt is the whole hub working at full power: analysis first, a plan you approve, then edits in a cloned style with hooks built like they matter. Every Top 10 effect below also works this way: name the effect, drop in a viral video sample if you have one, and the effect takes its feel from your sample.
+
 ## Just ask for things like this
 
 You do not need to know any style names. If you can dream it, type it in plain words and the hub works out which skills and motions to use. Zoom-ins, flashing cuts, words that pop, diagrams that draw themselves: that is the hub's problem, not yours. Start with sentences like these:
@@ -59,7 +75,7 @@ You do not need to know any style names. If you can dream it, type it in plain w
 11. **Make my podcast a video.** A moving waveform, captions, something to look at.
     Type: `Turn my podcast audio into a video with a moving waveform and captions.`
 12. **Copy a clip you love.** Drop in the clip and type:
-    `Use this clip as my exemplar. Work out how it is made, pace, captions, motion, and make my video feel like it. Do not copy its words.`
+    `Copy the editing style of this viral video: its pace, captions, and motion. Make my video feel like it. Do not copy its words.`
 
 If your idea is not on this list, type it anyway in your own words. The conductor's whole job is turning "make it pop" into the right combination of skills.
 
@@ -111,7 +127,7 @@ Type: `Analyse this video and create a Chalk It Up effect. Show me your plan bef
 
 **Always make Claude analyse your video first.** Every prompt in this library starts with analysis: transcribe it, find the strongest moments, say why they are strong, then propose the plan. An agent that has studied your video cuts your best moments. One that has not, guesses.
 
-**Use an exemplar when you have one.** An exemplar is a clip you love. Drop it in and type: `Use this clip as my exemplar. Match its pace, its captions, and how it shows proof. Do not copy its words.` This library has a built-in exemplar standard (an AI building a 3D animation on screen, result visible in the first 2 seconds, proof for every claim), but your own exemplar always wins.
+**Use a viral video sample when you have one.** Drop in a clip you love, named something simple like `viral-video1.mp4`, and type: `Copy the editing style of viral-video1.mp4: its pace, its captions, its motion, and how it shows proof. Do not copy its words.` This library has a built-in standard (an AI building a 3D animation on screen, result visible in the first 2 seconds, proof for every claim), but your own sample always wins.
 
 ## Copy-ready prompts
 
