@@ -65,47 +65,47 @@ If your idea is not on this list, type it anyway in your own words. The conducto
 
 ## The Top 10 orchestrations
 
-Ten named machines. Each one eats **20 to 30 seconds of raw footage** and hands back a finished short. Each is a real orchestration file in this library, so when you name one, Claude installs exactly its skills and follows its steps. These are the ten to put your photos on.
+Ten effects. Each one eats **20 to 30 seconds of raw footage** and hands back a finished short. You never learn their settings. You connect the hub, drop in a clip, and type one sentence: **"Analyse this video and create a [name] effect."** Each effect below is a real orchestration file in this library, so naming it installs exactly its skills and follows its steps.
 
-### 1. Proof Pop
-Your screen demo becomes a split-screen proof short: demo on top, you below, the claim first, the evidence on screen, numbers big.
-Type: `Use the Proof Pop orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+### 1. The Showcase Effect
+Split screen, 9:16. Your proof on top, you claiming it below. On the key line the top zooms hard into the evidence.
+Type: `Analyse this video and create a Showcase Effect. Show me your plan before you edit.`
 
-### 2. Loading Screen Legend
-You as a painted game loading screen, sunset panels and all, then your clip plays with a cheeky MISSION PASSED at the win.
-Type: `Use the Loading Screen Legend orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+### 2. The GTA Drop
+Your best frame becomes a painted loading screen, bar filling, then it rips into your clip and MISSION PASSED slams in at the win.
+Type: `Analyse this video and create a GTA Drop effect. Show me your plan before you edit.`
 
-### 3. Trailer in 30
-Your footage cut like a game trailer: a shot every 3 seconds, neon grade, slow-motion stop at the end.
-Type: `Use the Trailer in 30 orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+### 3. The Trailer Cut
+Your footage as a game trailer: a shot every 3 seconds, neon grade, slow-motion dead stop at the end.
+Type: `Analyse this video and create a Trailer Cut effect. Show me your plan before you edit.`
 
 ### 4. Time Machine '03
-Any clip becomes genuine 2003 home video: timestamp, wobbly camera, autofocus hunting, nothing modern left in frame.
-Type: `Use the Time Machine '03 orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+Your clip as real 2003 home video: timestamp, focus hunting, wobble, and nothing modern left in frame.
+Type: `Analyse this video and create a Time Machine '03 effect. Show me your plan before you edit.`
 
 ### 5. The Showdown
-Wrong way and right way in the same frame, red cross against green tick. The teaching format that never misses.
-Type: `Use The Showdown orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+Wrong way vs right way in one frame, cross against tick, one word at a time between them.
+Type: `Analyse this video and create a Showdown effect. Show me your plan before you edit.`
 
 ### 6. Drop the Beat
-Your clip cut so every edit lands on the music: ramps into the drop, slow motion on the big moment.
-Type: `Use the Drop the Beat orchestration on this clip with this track: [TRACK]. Analyse it first, show me the beat map, and edit only after I say yes.`
+Every cut lands on the music. Ramps into the drop, slow motion on the big moment.
+Type: `Analyse this video and create a Drop the Beat effect with this track: [TRACK]. Show me the beat map before you edit.`
 
 ### 7. The Infinite Dive
-Your camera dives into the screen inside your screen, deeper and deeper, and lands on the reveal.
-Type: `Use The Infinite Dive orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+The camera dives into the screen inside your screen, level after level, and lands on the reveal.
+Type: `Analyse this video and create an Infinite Dive effect. Show me your plan before you edit.`
 
 ### 8. The Living Diagram
-You explain one idea, and the diagram draws itself as you speak, numbers landing big on the exact words.
-Type: `Use The Living Diagram orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+You explain, the diagram draws itself beside you in time with your voice, numbers landing on their words.
+Type: `Analyse this video and create a Living Diagram effect. Show me your plan before you edit.`
 
-### 9. Headline Machine
-Thirty seconds of you on one news story becomes a news short with the source on screen and the key number huge.
-Type: `Use the Headline Machine orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+### 9. Headline Pop
+You claim it, the real headline slams in above you, and the key number fills the screen on the word you say it.
+Type: `Analyse this video and create a Headline Pop effect. Show me your plan before you edit.`
 
 ### 10. Chalk It Up
-Your lesson drawn on a chalkboard as you teach it. The final board is a handout your students keep.
-Type: `Use the Chalk It Up orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+Your lesson chalked onto a board as you teach it. The final board is a handout your students keep.
+Type: `Analyse this video and create a Chalk It Up effect. Show me your plan before you edit.`
 
 ## Two habits that make every clip better
 

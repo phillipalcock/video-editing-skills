@@ -1,11 +1,11 @@
 ---
 name: loading-screen-legend-orchestra
-description: Loading Screen Legend: a complete orchestration for 20 to 30 seconds of raw footage. Parent style: gta-loading-screen variant. Triggers on "loading screen legend", or a request matching its input.
+description: The GTA Drop: a Top 10 orchestration in the Video Editing Skills hub, built for 20 to 30 seconds of raw footage. Triggers on "analyse this video and create a GTA Drop effect", "The GTA Drop", or a request matching what it makes.
 ---
 
-# Loading Screen Legend
+# The GTA Drop
 
-An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of raw footage: small input, finished short. Like every hub orchestration, it analyses first, shows a plan, and edits only after the user approves.
+A Top 10 orchestration in the Video Editing Skills hub. Small input, finished short: 20 to 30 seconds of raw footage in, one effect out. The user asks in plain words: **"Analyse this video and create a GTA Drop effect."** The agent does the rest: analyse first, show a plan, edit only after the user says yes.
 
 ## Skills this orchestration installs
 
@@ -14,14 +14,15 @@ An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of
 - `skills/text-and-titles/caption-presets` (caption-presets)
 - `skills/publishing/tella-anti-slop` (tella-anti-slop)
 
-Input: 20 to 30 seconds of raw footage of a person, a place, or a product, ideally with one confident pose or walk-toward-camera moment. Output: a GTA style loading screen opening into the clip.
-## Workflow
-1. Pick the hero frame: confident pose, strong light. Generate the painted portrait from it (bold outlines, saturated colour, sunset gradient, paper texture).
-2. Build the loading screen: portrait panels slide in, title in heavy block type, loading bar fills over 3 to 5 seconds.
-3. The clip plays under a light corner HUD. One gag only: a MISSION PASSED card at the win moment, or WASTED at the fail moment.
-4. Captions in benchmark style throughout.
-5. Check: no game logos, fonts, or music. The look is homage, all assets original.
+WHAT IT LOOKS LIKE
+Your best frame freezes and turns into a painted game poster: bold outlines, sunset panels sliding in, your name in heavy block type, a loading bar filling underneath. Then the poster RIPS away into your clip, a small game HUD lives in the corners, and at your win moment a MISSION PASSED card slams in.
+
+THE BUILD
+1. Analyse the clip: find the hero frame (confident pose, strong light) and the win moment.
+2. Generate the painted poster from the hero frame. Original art in the style, never game logos, fonts, or music.
+3. Build the drop: poster, loading bar, rip into the clip, corner HUD, one card only.
+4. Check: the gag frames the content, it never covers your face, captions, or the point.
 
 ## The prompt
 
-Type: `Use the Loading Screen Legend orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+Type: `Analyse this video and create a GTA Drop effect. Show me your plan before you edit, and only edit after I say yes.`

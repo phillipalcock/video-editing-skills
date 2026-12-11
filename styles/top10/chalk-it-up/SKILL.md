@@ -1,11 +1,11 @@
 ---
 name: chalk-it-up-orchestra
-description: Chalk It Up: a complete orchestration for 20 to 30 seconds of raw footage. Parent style: chalkboard-classroom variant. Triggers on "chalk it up", or a request matching its input.
+description: Chalk It Up: a Top 10 orchestration in the Video Editing Skills hub, built for 20 to 30 seconds of raw footage. Triggers on "analyse this video and create a Chalk It Up effect", "Chalk It Up", or a request matching what it makes.
 ---
 
 # Chalk It Up
 
-An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of raw footage: small input, finished short. Like every hub orchestration, it analyses first, shows a plan, and edits only after the user approves.
+A Top 10 orchestration in the Video Editing Skills hub. Small input, finished short: 20 to 30 seconds of raw footage in, one effect out. The user asks in plain words: **"Analyse this video and create a Chalk It Up effect."** The agent does the rest: analyse first, show a plan, edit only after the user says yes.
 
 ## Skills this orchestration installs
 
@@ -14,14 +14,15 @@ An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of
 - `skills/screen-and-graphics/tella-explainer-graphics` (tella-explainer-graphics)
 - `skills/text-and-titles/caption-presets` (caption-presets)
 
-Input: 20 to 30 seconds of you teaching one point. Output: the point drawn on a chalkboard as you teach it.
-## Workflow
-1. Plan the final board first: the whole point on one board, in chalk. Work backwards to the drawing order.
-2. Elements sketch in, timed to your words. Underlines and circles land as emphasis.
-3. A margin column keeps the running summary: the lines a student would copy.
-4. Your voice carries it; your face is optional in a corner, the board is the star.
-5. Check: freeze the final board. A student could copy the whole point from that one frame, and that frame is delivered as the handout image.
+WHAT IT LOOKS LIKE
+A dark board. Your voice teaching. Chalk lines sketch themselves as you reach each point: the diagram, the steps, the underline slashing under the key word, the circle around the answer. In the margin, the three lines a student would copy down appear one by one. The last frame is the whole lesson on one board.
+
+THE BUILD
+1. Plan the final board first, then work backwards to the drawing order.
+2. Sketch-in timed to your words. Emphasis marks land as emphasis, never as decoration.
+3. Deliver the final board frame as a handout image with the video.
+4. Check: a student could copy the whole point from the frozen final frame.
 
 ## The prompt
 
-Type: `Use the Chalk It Up orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+Type: `Analyse this video and create a Chalk It Up effect. Show me your plan before you edit, and only edit after I say yes.`

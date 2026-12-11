@@ -1,11 +1,11 @@
 ---
 name: headline-machine-orchestra
-description: Headline Machine: a complete orchestration for 20 to 30 seconds of raw footage. Parent style: ai-news-shorts variant. Triggers on "headline machine", or a request matching its input.
+description: Headline Pop: a Top 10 orchestration in the Video Editing Skills hub, built for 20 to 30 seconds of raw footage. Triggers on "analyse this video and create a Headline Pop effect", "Headline Pop", or a request matching what it makes.
 ---
 
-# Headline Machine
+# Headline Pop
 
-An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of raw footage: small input, finished short. Like every hub orchestration, it analyses first, shows a plan, and edits only after the user approves.
+A Top 10 orchestration in the Video Editing Skills hub. Small input, finished short: 20 to 30 seconds of raw footage in, one effect out. The user asks in plain words: **"Analyse this video and create a Headline Pop effect."** The agent does the rest: analyse first, show a plan, edit only after the user says yes.
 
 ## Skills this orchestration installs
 
@@ -15,14 +15,15 @@ An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of
 - `skills/screen-and-graphics/tella-data-callouts` (tella-data-callouts)
 - `skills/text-and-titles/tella-title-cards` (tella-title-cards)
 
-Input: 20 to 30 seconds of you talking about one news story. Output: a news short with the source on screen.
-## Workflow
-1. Pull the claim out of the clip in one line. Pull the key number out too.
-2. The claim is the hook, first 3 seconds. The source (publication, headline) appears on screen while you discuss it, spotlighted.
-3. The key number lands as a big callout on the spoken word.
-4. Title card in the series design. Description names the source.
-5. Check: the claim is no stronger than the source, and the date is the story's date.
+WHAT IT LOOKS LIKE
+You make the claim. The actual headline from the actual source SLAMS in above you, spotlight on the words you are quoting. The key number explodes to fill the screen on the word you say it. Nobody has to take your word for anything: the proof is bigger than you are.
+
+THE BUILD
+1. Analyse the clip: one story, one claim, one key number. More than one story means more than one short.
+2. The claim is the hook, first 3 seconds. Source on screen while discussed, never after.
+3. Number callout on the spoken word, title card in the series design.
+4. Check: the claim is no stronger than the source, and the date is the story's date.
 
 ## The prompt
 
-Type: `Use the Headline Machine orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+Type: `Analyse this video and create a Headline Pop effect. Show me your plan before you edit, and only edit after I say yes.`

@@ -1,11 +1,11 @@
 ---
 name: drop-the-beat-orchestra
-description: Drop the Beat: a complete orchestration for 20 to 30 seconds of raw footage. Parent style: beat-sync variant. Triggers on "drop the beat", or a request matching its input.
+description: Drop the Beat: a Top 10 orchestration in the Video Editing Skills hub, built for 20 to 30 seconds of raw footage. Triggers on "analyse this video and create a Drop the Beat effect", "Drop the Beat", or a request matching what it makes.
 ---
 
 # Drop the Beat
 
-An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of raw footage: small input, finished short. Like every hub orchestration, it analyses first, shows a plan, and edits only after the user approves.
+A Top 10 orchestration in the Video Editing Skills hub. Small input, finished short: 20 to 30 seconds of raw footage in, one effect out. The user asks in plain words: **"Analyse this video and create a Drop the Beat effect."** The agent does the rest: analyse first, show a plan, edit only after the user says yes.
 
 ## Skills this orchestration installs
 
@@ -13,13 +13,15 @@ An orchestration in the Video Editing Skills hub. It runs on 20 to 30 seconds of
 - `skills/motion-and-effects/tella-transitions` (tella-transitions)
 - `skills/motion-and-effects/camera-move-library` (camera-move-library)
 
-Input: 20 to 30 seconds of raw footage plus one music track the user has the rights to use. Output: every cut on the beat, ramps into the drop.
-## Workflow
-1. Beat map the track first (the beat-map skill): beats, accents, the drop. Show the map.
-2. Assign the footage's best moments to accents, scene changes to the drop.
-3. Speed ramp inside shots: slow into the big moment, fast through the ordinary, real time on the point.
-4. Check with eyes closed (every cut feels inevitable) and sound off (the rhythm is visible).
+WHAT IT LOOKS LIKE
+Your clip welded to the music. Cuts land on beats like drum hits. Motion speeds up through the ordinary bits, slows into the big moment, and the drop hits with a scene change and a crash zoom together.
+
+THE BUILD
+1. Beat map the track first: beats, accents, the drop. The user sees the map before any cutting.
+2. Assign the footage's best moments to accents, scene changes to drops.
+3. Ramp inside the shots, cut on the marks.
+4. Check eyes closed (every cut feels inevitable), then sound off (the rhythm is still visible).
 
 ## The prompt
 
-Type: `Use the Drop the Beat orchestration on this clip. Analyse it first, show me your plan, and edit only after I say yes.`
+Type: `Analyse this video and create a Drop the Beat effect. Show me your plan before you edit, and only edit after I say yes.`
